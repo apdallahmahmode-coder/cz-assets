@@ -28,7 +28,7 @@ if(SRCH)go();else J('search.json').then(function(j){SRCH=j;go()})}
 function sec(l,v){return v&&v.length?'<div class="k">'+l+'</div><div class="chips">'+pl(v)+'</div>':''}
 function rowv(l,v){return v?'<div class="row">'+l+': '+v+'</div>':''}
 function film(id){shard('f',id).then(function(f){if(!f)return list();var co=(f.co||[]).map(e).join('، '),s=f.k=='series';
-var top=rowv(s?'تاريخ العرض':'تاريخ الصدور',e(f.d))+(s?'':rowv('الإيرادات',f.g?money(f.g):'')+rowv('الميزانية',f.b?money(f.b):''))+(f.cc&&f.cc.length?'<div class="row">بلد الإنتاج: <span class="chips">'+f.cc.map(function(c){return '<a href="#/c/'+c[0]+'">'+e(c[1])+'</a>'}).join('')+'</span></div>':'')+rowv('شركات الإنتاج',co);
+var dd=String(f.d||''); if(/-00-/.test(dd)||/-01-01$/.test(dd)) dd=dd.slice(0,4); var top=rowv(s?'تاريخ العرض':'تاريخ الصدور',e(dd))+(s?'':rowv('الإيرادات',f.g?money(f.g):'')+rowv('الميزانية',f.b?money(f.b):''))+(f.cc&&f.cc.length?'<div class="row">بلد الإنتاج: <span class="chips">'+f.cc.map(function(c){return '<a href="#/c/'+c[0]+'">'+e(c[1])+'</a>'}).join('')+'</span></div>':'')+rowv('شركات الإنتاج',co);
 var people=sec('الإخراج',f.dir)+sec('التأليف',f.wr)+sec('الموسيقى التصويرية',f.mu)+sec('الأبطال',f.cast);
 M.innerHTML='<div class="card">'+card(f.t,f.y||'',1,f.po)+(AR[id]?'<div class="k" dir="rtl">'+e(AR[id])+'</div>':'')+top+'</div>'+(people?'<div class="card">'+people+'</div>':'')}).catch(list)}
 var RN={a:'تمثيل',d:'إخراج',w:'تأليف',m:'موسيقى'};
