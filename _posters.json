@@ -515,6 +515,416 @@
    "num": "054-chunibyo.jpg",
    "slug": "chunibyo",
    "seq": 54
+  },
+  {
+   "n": 55,
+   "id": "an8074",
+   "cat": "Gakuen Mokushiroku: HIGHSCHOOL OF THE DEAD",
+   "text": "HIGH SCHOOL OF THE DEAD",
+   "file": "cz-assets/an8074.webp",
+   "num": "055-highschool-of-the-dead.jpg",
+   "slug": "highschool-of-the-dead",
+   "seq": 55
+  },
+  {
+   "n": 56,
+   "id": "an104252",
+   "cat": "Maou-sama, Retry!",
+   "text": "THE MIGHTY MAOU",
+   "file": "cz-assets/an104252.webp",
+   "num": "056-mighty-maou.jpg",
+   "slug": "mighty-maou",
+   "seq": 56
+  },
+  {
+   "n": 57,
+   "id": "an20626",
+   "cat": "FAIRY TAIL (2014)",
+   "text": "FAIRY TAIL",
+   "file": "cz-assets/an20626.webp",
+   "num": "057-fairy-tail.jpg",
+   "slug": "fairy-tail",
+   "seq": 57
+  },
+  {
+   "n": 58,
+   "id": "an166613",
+   "cat": "Jigokuraku 2nd Season",
+   "text": "HELL'S PARADISE",
+   "file": "cz-assets/an166613.webp",
+   "num": "058-hells-paradise.jpg",
+   "slug": "hells-paradise",
+   "seq": 58
+  },
+  {
+   "n": 59,
+   "id": "an98034",
+   "cat": "Saiki Kusuo no Ψ-nan 2",
+   "text": "THE DISASTROUS LIFE OF SAIKI K",
+   "file": "cz-assets/an98034.webp",
+   "num": "059-saiki-k.jpg",
+   "slug": "saiki-k",
+   "seq": 59
+  },
+  {
+   "n": 60,
+   "id": "an20513",
+   "cat": "PSYCHO-PASS 2",
+   "text": "PSYCHO-PASS 2",
+   "file": "cz-assets/an20513.webp",
+   "num": "060-psycho-pass-2.jpg",
+   "slug": "psycho-pass-2",
+   "seq": 60
+  },
+  {
+   "n": 61,
+   "id": "an11741",
+   "cat": "Fate/Zero 2nd Season",
+   "text": "FATE/ZERO",
+   "file": "cz-assets/an11741.webp",
+   "num": "061-fate-zero.jpg",
+   "slug": "fate-zero",
+   "seq": 61
+  },
+  {
+   "n": 62,
+   "id": "an176301",
+   "cat": "Kusuriya no Hitorigoto 2nd Season",
+   "text": "THE APOTHECARY DIARIES",
+   "file": "cz-assets/an176301.webp",
+   "num": "062-apothecary-diaries.jpg",
+   "slug": "apothecary-diaries",
+   "seq": 62
+  },
+  {
+   "n": 63,
+   "id": "an153406",
+   "cat": "Kami no Tou: Tower of God 2nd Season",
+   "text": "TOWER OF GOD",
+   "file": "cz-assets/an153406.webp",
+   "num": "063-tower-of-god.jpg",
+   "slug": "tower-of-god",
+   "seq": 63
+  },
+  {
+   "n": 64,
+   "id": "an166531",
+   "cat": "[Oshi no Ko] 2nd Season",
+   "text": "OSHI NO KO",
+   "file": "cz-assets/an166531.webp",
+   "num": "064-oshi-no-ko.jpg",
+   "slug": "oshi-no-ko",
+   "seq": 64
+  },
+  {
+   "n": 65,
+   "id": "an21776",
+   "cat": "Kobayashi-san Chi no Maidragon",
+   "text": "MISS KOBAYASHI'S DRAGON MAID",
+   "file": "cz-assets/an21776.webp",
+   "num": "065-dragon-maid.jpg",
+   "slug": "dragon-maid",
+   "seq": 65
+  },
+  {
+   "n": 66,
+   "id": "an109261",
+   "cat": "Go-toubun no Hanayome ∬",
+   "text": "THE QUINTESSENTIAL QUINTUPLETS",
+   "file": "cz-assets/an109261.webp",
+   "num": "066-quintuplets.jpg",
+   "slug": "quintuplets",
+   "seq": 66
+  },
+  {
+   "n": 67,
+   "id": "an142984",
+   "cat": "Komi-san wa, Komyushou desu. 2",
+   "text": "KOMI CAN'T COMMUNICATE",
+   "file": "cz-assets/an142984.webp",
+   "num": "067-komi.jpg",
+   "slug": "komi",
+   "seq": 67
+  },
+  {
+   "n": 68,
+   "id": "an161964",
+   "cat": "Kage no Jitsuryokusha ni Naritakute! 2nd season",
+   "text": "THE EMINENCE IN SHADOW",
+   "file": "cz-assets/an161964.webp",
+   "num": "068-eminence.jpg",
+   "slug": "eminence",
+   "seq": 68
+  },
+  {
+   "n": 69,
+   "id": "an138565",
+   "cat": "Fumetsu no Anata e Season 2",
+   "text": "TO YOUR ETERNITY",
+   "file": "cz-assets/an138565.webp",
+   "num": "069-to-your-eternity.jpg",
+   "slug": "to-your-eternity",
+   "seq": 69
+  },
+  {
+   "n": 70,
+   "id": "an124410",
+   "cat": "Kanojo, Okarishimasu 2nd Season",
+   "text": "RENT-A-GIRLFRIEND",
+   "file": "cz-assets/an124410.webp",
+   "num": "070-rent-a-girlfriend.jpg",
+   "slug": "rent-a-girlfriend",
+   "seq": 70
+  },
+  {
+   "n": 71,
+   "id": "an108623",
+   "cat": "Goblin Slayer: GOBLIN'S CROWN",
+   "text": "GOBLIN SLAYER",
+   "file": "cz-assets/an108623.webp",
+   "num": "071-goblin-slayer.jpg",
+   "slug": "goblin-slayer",
+   "seq": 71
+  },
+  {
+   "n": 72,
+   "id": "an9969",
+   "cat": "Gintama'",
+   "text": "GINTAMA",
+   "file": "cz-assets/an9969.webp",
+   "num": "072-gintama.jpg",
+   "slug": "gintama",
+   "seq": 72
+  },
+  {
+   "n": 73,
+   "id": "an166610",
+   "cat": "MASHLE: Kami Shinkakusha Kouho Senbatsu Shiken-hen",
+   "text": "MASHLE",
+   "file": "cz-assets/an166610.webp",
+   "num": "073-mashle.jpg",
+   "slug": "mashle",
+   "seq": 73
+  },
+  {
+   "n": 74,
+   "id": "an20652",
+   "cat": "Durarara!!×2 Shou",
+   "text": "DURARARA!!",
+   "file": "cz-assets/an20652.webp",
+   "num": "074-durarara.jpg",
+   "slug": "durarara",
+   "seq": 74
+  },
+  {
+   "n": 75,
+   "id": "an178754",
+   "cat": "Kaijuu 8-gou 2nd Season",
+   "text": "KAIJU NO. 8",
+   "file": "cz-assets/an178754.webp",
+   "num": "075-kaiju-no-8.jpg",
+   "slug": "kaiju-no-8",
+   "seq": 75
+  },
+  {
+   "n": 76,
+   "id": "an16894",
+   "cat": "Kuroko no Basket 2nd SEASON",
+   "text": "KUROKO'S BASKETBALL",
+   "file": "cz-assets/an16894.webp",
+   "num": "076-kuroko.jpg",
+   "slug": "kuroko",
+   "seq": 76
+  },
+  {
+   "n": 77,
+   "id": "an7791",
+   "cat": "K-ON!!",
+   "text": "K-ON!",
+   "file": "cz-assets/an7791.webp",
+   "num": "077-k-on.jpg",
+   "slug": "k-on",
+   "seq": 77
+  },
+  {
+   "n": 78,
+   "id": "an98635",
+   "cat": "ReLIFE: Kanketsu-hen",
+   "text": "RELIFE",
+   "file": "cz-assets/an98635.webp",
+   "num": "078-relife.jpg",
+   "slug": "relife",
+   "seq": 78
+  },
+  {
+   "n": 79,
+   "id": "an20606",
+   "cat": "Kuroshitsuji: Book of Circus",
+   "text": "BLACK BUTLER",
+   "file": "cz-assets/an20606.webp",
+   "num": "079-black-butler.jpg",
+   "slug": "black-butler",
+   "seq": 79
+  },
+  {
+   "n": 80,
+   "id": "an101291",
+   "cat": "Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai",
+   "text": "RASCAL DOES NOT DREAM OF BUNNY GIRL SENPAI",
+   "file": "cz-assets/an101291.webp",
+   "num": "080-bunny-girl-senpai.jpg",
+   "slug": "bunny-girl-senpai",
+   "seq": 80
+  },
+  {
+   "n": 81,
+   "id": "an14719",
+   "cat": "JoJo no Kimyou na Bouken (TV)",
+   "text": "JOJO'S BIZARRE ADVENTURE",
+   "file": "cz-assets/an14719.webp",
+   "num": "081-jojo.jpg",
+   "slug": "jojo",
+   "seq": 81
+  },
+  {
+   "n": 82,
+   "id": "an176496",
+   "cat": "Ore dake Level Up na Ken: Season 2 - Arise from the Shadow",
+   "text": "SOLO LEVELING",
+   "file": "cz-assets/an176496.webp",
+   "num": "082-solo-leveling.jpg",
+   "slug": "solo-leveling",
+   "seq": 82
+  },
+  {
+   "n": 83,
+   "id": "an112301",
+   "cat": "Maou Gakuin no Futekigousha: Shijou Saikyou no Maou no Shiso, Tensei shite Shison-tachi no Gakkou e Kayou",
+   "text": "THE MISFIT OF DEMON KING ACADEMY",
+   "file": "cz-assets/an112301.webp",
+   "num": "083-misfit-demon-king-academy.jpg",
+   "slug": "misfit-demon-king-academy",
+   "seq": 83
+  },
+  {
+   "n": 84,
+   "id": "an145545",
+   "cat": "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 2nd Season",
+   "text": "CLASSROOM OF THE ELITE",
+   "file": "cz-assets/an145545.webp",
+   "num": "084-classroom-of-the-elite.jpg",
+   "slug": "classroom-of-the-elite",
+   "seq": 84
+  },
+  {
+   "n": 85,
+   "id": "an114236",
+   "cat": "Enen no Shouboutai: Ni no Shou",
+   "text": "FIRE FORCE",
+   "file": "cz-assets/an114236.webp",
+   "num": "085-fire-force.jpg",
+   "slug": "fire-force",
+   "seq": 85
+  },
+  {
+   "n": 86,
+   "id": "an108725",
+   "cat": "Yakusoku no Neverland 2",
+   "text": "THE PROMISED NEVERLAND",
+   "file": "cz-assets/an108725.webp",
+   "num": "086-promised-neverland.jpg",
+   "slug": "promised-neverland",
+   "seq": 86
+  },
+  {
+   "n": 87,
+   "id": "an21170",
+   "cat": "Ansatsu Kyoushitsu 2nd Season",
+   "text": "ASSASSINATION CLASSROOM",
+   "file": "cz-assets/an21170.webp",
+   "num": "087-assassination-classroom.jpg",
+   "slug": "assassination-classroom",
+   "seq": 87
+  },
+  {
+   "n": 88,
+   "id": "an127720",
+   "cat": "Mushoku Tensei: Isekai Ittara Honki Dasu Part 2",
+   "text": "MUSHOKU TENSEI: JOBLESS REINCARNATION",
+   "file": "cz-assets/an127720.webp",
+   "num": "088-mushoku-tensei.jpg",
+   "slug": "mushoku-tensei",
+   "seq": 88
+  },
+  {
+   "n": 89,
+   "id": "an108511",
+   "cat": "Tensei Shitara Slime Datta Ken 2nd Season",
+   "text": "THAT TIME I GOT REINCARNATED AS A SLIME",
+   "file": "cz-assets/an108511.webp",
+   "num": "089-slime.jpg",
+   "slug": "slime",
+   "seq": 89
+  },
+  {
+   "n": 90,
+   "id": "an98437",
+   "cat": "Overlord II",
+   "text": "OVERLORD",
+   "file": "cz-assets/an98437.webp",
+   "num": "090-overlord.jpg",
+   "slug": "overlord",
+   "seq": 90
+  },
+  {
+   "n": 91,
+   "id": "an20698",
+   "cat": "Yahari Ore no Seishun Love Come wa Machigatteiru. Zoku",
+   "text": "MY TEEN ROMANTIC COMEDY SNAFU",
+   "file": "cz-assets/an20698.webp",
+   "num": "091-snafu.jpg",
+   "slug": "snafu",
+   "seq": 91
+  },
+  {
+   "n": 92,
+   "id": "an107660",
+   "cat": "BEASTARS",
+   "text": "BEASTARS",
+   "file": "cz-assets/an107660.webp",
+   "num": "092-beastars.jpg",
+   "slug": "beastars",
+   "seq": 92
+  },
+  {
+   "n": 93,
+   "id": "an116267",
+   "cat": "Tonikaku Kawaii",
+   "text": "TONIKAWA: OVER THE MOON FOR YOU",
+   "file": "cz-assets/an116267.webp",
+   "num": "093-tonikawa.jpg",
+   "slug": "tonikawa",
+   "seq": 93
+  },
+  {
+   "n": 94,
+   "id": "an159831",
+   "cat": "Zom 100: Zombie ni Naru Made ni Shitai 100 no Koto",
+   "text": "ZOM 100: BUCKET LIST OF THE DEAD",
+   "file": "cz-assets/an159831.webp",
+   "num": "094-zom100.jpg",
+   "slug": "zom100",
+   "seq": 94
+  },
+  {
+   "n": 95,
+   "id": "an145064",
+   "cat": "Jujutsu Kaisen 2nd Season",
+   "text": "JUJUTSU KAISEN",
+   "file": "cz-assets/an145064.webp",
+   "num": "095-jujutsukaisen.jpg",
+   "slug": "jujutsukaisen",
+   "seq": 95
   }
  ]
 }
