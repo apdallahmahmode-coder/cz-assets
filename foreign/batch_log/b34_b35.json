@@ -666,5 +666,25 @@
    "w": 500,
    "h": 750
   }
+ ],
+ "replacements": [
+  {
+   "id": "Q840495",
+   "title": "Miami Vice",
+   "from": "AI (batch 3, b786)",
+   "to": "theposterdb.com real",
+   "poster_ver": 4,
+   "w": 500,
+   "h": 750
+  },
+  {
+   "id": "Q203108",
+   "title": "TMNT",
+   "from": "AI (batch 3, b786)",
+   "to": "theposterdb.com real",
+   "poster_ver": 4,
+   "w": 500,
+   "h": 750
+  }
  ]
 }
