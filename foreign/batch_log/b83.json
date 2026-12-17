@@ -1,0 +1,167 @@
+{
+ "batch": 83,
+ "installed": [
+  {
+   "id": "Q367216",
+   "t": "Bride of the Monster",
+   "y": 1955,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q1690061",
+   "t": "Land of the Pharaohs",
+   "y": 1955,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q1195538",
+   "t": "Man of the West",
+   "y": 1958,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q386522",
+   "t": "Nazarín",
+   "y": 1959,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q1949548",
+   "t": "Warlock",
+   "y": 1959,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q921764",
+   "t": "North to Alaska",
+   "y": 1960,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q1304344",
+   "t": "Letter Never Sent",
+   "y": 1960,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q1305072",
+   "t": "Lover Come Back",
+   "y": 1961,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q2565870",
+   "t": "Cartouche",
+   "y": 1962,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q1753868",
+   "t": "Kiss Me, Stupid",
+   "y": 1964,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q1816145",
+   "t": "Sandra",
+   "y": 1965,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q1318050",
+   "t": "Far from the Madding Crowd",
+   "y": 1967,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q748167",
+   "t": "Asterix the Gaul",
+   "y": 1967,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q775923",
+   "t": "Rachel, Rachel",
+   "y": 1968,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q1320705",
+   "t": "Ice Station Zebra",
+   "y": 1968,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q1637791",
+   "t": "Chitty Chitty Bang Bang",
+   "y": 1968,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q1753894",
+   "t": "Shalako",
+   "y": 1968,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q18415",
+   "t": "Spirits of the Dead",
+   "y": 1968,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q637192",
+   "t": "Paint Your Wagon",
+   "y": 1969,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q1198323",
+   "t": "Rider on the Rain",
+   "y": 1970,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q1418615",
+   "t": "Fritz the Cat",
+   "y": 1972,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q2306978",
+   "t": "O Lucky Man!",
+   "y": 1973,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q991511",
+   "t": "We All Loved Each Other So Much",
+   "y": 1974,
+   "pv": "1",
+   "shard": true
+  }
+ ],
+ "replacements": []
+}

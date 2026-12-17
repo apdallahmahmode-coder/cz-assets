@@ -1,0 +1,223 @@
+{
+ "batch": 84,
+ "installed": [
+  {
+   "id": "Q834385",
+   "t": "Silent Movie",
+   "y": 1976,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q496734",
+   "t": "Equus",
+   "y": 1977,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q910695",
+   "t": "March or Die",
+   "y": 1977,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q62746",
+   "t": "Soldier of Orange",
+   "y": 1977,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q1171692",
+   "t": "California Suite",
+   "y": 1978,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q542430",
+   "t": "Agatha",
+   "y": 1979,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q1194524",
+   "t": "Altered States",
+   "y": 1980,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q1939405",
+   "t": "Any Which Way You Can",
+   "y": 1980,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q1576981",
+   "t": "Piranha II: The Spawning",
+   "y": 1981,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q1284961",
+   "t": "Porky's",
+   "y": 1981,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q1199530",
+   "t": "Trail of the Pink Panther",
+   "y": 1982,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q1426423",
+   "t": "Cat People",
+   "y": 1982,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q646806",
+   "t": "Cannonball Run II",
+   "y": 1984,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q1071169",
+   "t": "Rhinestone",
+   "y": 1984,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q514701",
+   "t": "Return to Oz",
+   "y": 1985,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q558795",
+   "t": "Clue",
+   "y": 1985,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q1538224",
+   "t": "National Lampoon's European Vacation",
+   "y": 1985,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q1862355",
+   "t": "King Solomon's Mines",
+   "y": 1985,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q276734",
+   "t": "Matador",
+   "y": 1986,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q127421",
+   "t": "King Kong Lives",
+   "y": 1986,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q777564",
+   "t": "Pretty in Pink",
+   "y": 1986,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q1409792",
+   "t": "Firewalker",
+   "y": 1986,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q1542674",
+   "t": "Allan Quatermain and the Lost City of Gold",
+   "y": 1986,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q1968798",
+   "t": "Shanghai Surprise",
+   "y": 1986,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q668718",
+   "t": "Asterix in Britain",
+   "y": 1986,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q585203",
+   "t": "Hamburger Hill",
+   "y": 1987,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q605204",
+   "t": "Bad Taste",
+   "y": 1987,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q1170818",
+   "t": "Batteries Not Included",
+   "y": 1987,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q1770003",
+   "t": "September",
+   "y": 1987,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q378013",
+   "t": "Police Story 2",
+   "y": 1988,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q490566",
+   "t": "Appointment with Death",
+   "y": 1988,
+   "pv": "1",
+   "shard": true
+  }
+ ],
+ "replacements": []
+}
