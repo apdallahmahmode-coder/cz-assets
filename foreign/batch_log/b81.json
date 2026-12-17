@@ -1,0 +1,251 @@
+{
+ "batch": 81,
+ "installed": [
+  {
+   "id": "Q17002139",
+   "t": "Dragon Blade",
+   "y": 2015,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q17112933",
+   "t": "Scouts Guide to the Zombie Apocalypse",
+   "y": 2015,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q18786433",
+   "t": "Victoria",
+   "y": 2015,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q19571557",
+   "t": "Eddie the Eagle",
+   "y": 2016,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q19839914",
+   "t": "Billy Lynn's Long Halftime Walk",
+   "y": 2016,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q20649346",
+   "t": "Gold",
+   "y": 2016,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q20899741",
+   "t": "Mother's Day",
+   "y": 2016,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q24760080",
+   "t": "Blair Witch",
+   "y": 2016,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q19742713",
+   "t": "Guardians",
+   "y": 2017,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q19961444",
+   "t": "Kung Fu Yoga",
+   "y": 2017,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q27965056",
+   "t": "Detroit",
+   "y": 2017,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q27985123",
+   "t": "Papillon",
+   "y": 2017,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q27657013",
+   "t": "Crooked House",
+   "y": 2017,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q31193403",
+   "t": "Ayla: The Daughter of War",
+   "y": 2017,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q28912377",
+   "t": "Don't Worry, He Won't Get Far on Foot",
+   "y": 2018,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q30611788",
+   "t": "Upgrade",
+   "y": 2018,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q47470782",
+   "t": "Leave No Trace",
+   "y": 2018,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q48672735",
+   "t": "Second Act",
+   "y": 2018,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q60040460",
+   "t": "Fractured",
+   "y": 2019,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q63246549",
+   "t": "Les Misérables",
+   "y": 2019,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q59238943",
+   "t": "Honest Thief",
+   "y": 2020,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q60836025",
+   "t": "Ammonite",
+   "y": 2020,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q77833628",
+   "t": "Miss Americana",
+   "y": 2020,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q64067920",
+   "t": "Infinite",
+   "y": 2021,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q97275472",
+   "t": "Malcolm & Marie",
+   "y": 2021,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q85762670",
+   "t": "Gangubai Kathiawadi",
+   "y": 2022,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q104094034",
+   "t": "Spiderhead",
+   "y": 2022,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q108559256",
+   "t": "Lyle, Lyle, Crocodile",
+   "y": 2022,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q107377383",
+   "t": "White Noise",
+   "y": 2022,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q111170246",
+   "t": "Violent Night",
+   "y": 2022,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q108690659",
+   "t": "Extraction 2",
+   "y": 2023,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q111629600",
+   "t": "Rebel Moon — Part One: A Child of Fire",
+   "y": 2023,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q113467000",
+   "t": "Insidious: The Red Door",
+   "y": 2023,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q120900212",
+   "t": "Io capitano",
+   "y": 2023,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q112054756",
+   "t": "Here",
+   "y": 2024,
+   "pv": "1",
+   "shard": true
+  }
+ ],
+ "replacements": []
+}
