@@ -1,0 +1,167 @@
+{
+ "batch": 76,
+ "installed": [
+  {
+   "id": "Q930372",
+   "t": "Camelot",
+   "y": 1967,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q1517207",
+   "t": "Death Rides a Horse",
+   "y": 1967,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q1490198",
+   "t": "Sabata",
+   "y": 1969,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q1500326",
+   "t": "Kes",
+   "y": 1969,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q956288",
+   "t": "Woodstock",
+   "y": 1970,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q1342653",
+   "t": "Walkabout",
+   "y": 1971,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q685126",
+   "t": "Dracula A.D. 1972",
+   "y": 1972,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q392924",
+   "t": "Airport 1975",
+   "y": 1974,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q917403",
+   "t": "Bring Me the Head of Alfredo Garcia",
+   "y": 1974,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q542466",
+   "t": "Zorro",
+   "y": 1975,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q1419797",
+   "t": "Tommy",
+   "y": 1975,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q2362805",
+   "t": "Flic Story",
+   "y": 1975,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q851611",
+   "t": "Bugsy Malone",
+   "y": 1976,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q1638262",
+   "t": "Sinbad and the Eye of the Tiger",
+   "y": 1977,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q1140216",
+   "t": "Piranha",
+   "y": 1978,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q777970",
+   "t": "Xanadu",
+   "y": 1980,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q1471965",
+   "t": "Heavy Metal",
+   "y": 1981,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q566890",
+   "t": "Annie",
+   "y": 1982,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q848285",
+   "t": "Death Wish II",
+   "y": 1982,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q1627161",
+   "t": "Honkytonk Man",
+   "y": 1982,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q195710",
+   "t": "Krull",
+   "y": 1983,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q780469",
+   "t": "Yentl",
+   "y": 1983,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q1753575",
+   "t": "Educating Rita",
+   "y": 1983,
+   "pv": "1",
+   "shard": true
+  }
+ ],
+ "replacements": []
+}

@@ -1,0 +1,223 @@
+{
+ "batch": 73,
+ "installed": [
+  {
+   "id": "Q403442",
+   "t": "Get the Gringo",
+   "y": 2012,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q1236069",
+   "t": "Farewell, My Queen",
+   "y": 2012,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q1199262",
+   "t": "Katy Perry: Part of Me",
+   "y": 2012,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q2025754",
+   "t": "Stolen",
+   "y": 2012,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q2698322",
+   "t": "Arbitrage",
+   "y": 2012,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q3061288",
+   "t": "Out of the Furnace",
+   "y": 2013,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q4026942",
+   "t": "Labor Day",
+   "y": 2013,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q5664643",
+   "t": "Underdogs",
+   "y": 2013,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q12161666",
+   "t": "Curse of Chucky",
+   "y": 2013,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q13794921",
+   "t": "Sharknado",
+   "y": 2013,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q12127154",
+   "t": "Ride Along",
+   "y": 2014,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q15907466",
+   "t": "Queen",
+   "y": 2014,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q16576446",
+   "t": "Warsaw 44",
+   "y": 2014,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q5957665",
+   "t": "Muhammad: The Messenger of God",
+   "y": 2015,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q13222089",
+   "t": "Jane Got a Gun",
+   "y": 2015,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q16672410",
+   "t": "Regression",
+   "y": 2015,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q18154069",
+   "t": "Sinister 2",
+   "y": 2015,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q17182419",
+   "t": "Grimsby",
+   "y": 2016,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q17082319",
+   "t": "Before I Wake",
+   "y": 2016,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q18324869",
+   "t": "Everybody Wants Some!!",
+   "y": 2016,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q22238173",
+   "t": "Fire at Sea",
+   "y": 2016,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q19608844",
+   "t": "My Life as a Zucchini",
+   "y": 2016,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q12130601",
+   "t": "Song to Song",
+   "y": 2017,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q26882523",
+   "t": "American Assassin",
+   "y": 2017,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q28130946",
+   "t": "Cult of Chucky",
+   "y": 2017,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q36951270",
+   "t": "Loving Pablo",
+   "y": 2017,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q27957924",
+   "t": "Mary Magdalene",
+   "y": 2018,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q27957927",
+   "t": "Tully",
+   "y": 2018,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q42802162",
+   "t": "Operation Finale",
+   "y": 2018,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q47486507",
+   "t": "Mandy",
+   "y": 2018,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q48672553",
+   "t": "Book Club",
+   "y": 2018,
+   "pv": "1",
+   "shard": true
+  }
+ ],
+ "replacements": []
+}

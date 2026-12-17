@@ -1,0 +1,47 @@
+{
+ "batch": "ai_5b_6",
+ "installed": [
+  {
+   "id": "Q739502",
+   "t": "SexAndTheCity2",
+   "pv": "1",
+   "origin": "ai",
+   "shard": true
+  },
+  {
+   "id": "Q733722",
+   "t": "LoveAndOtherDrugs",
+   "pv": "1",
+   "origin": "ai",
+   "shard": true
+  },
+  {
+   "id": "Q900362",
+   "t": "TheLastSong",
+   "pv": "1",
+   "origin": "ai",
+   "shard": true
+  },
+  {
+   "id": "Q922630",
+   "t": "TheUglyTruth",
+   "pv": "1",
+   "origin": "ai",
+   "shard": true
+  },
+  {
+   "id": "Q1128756",
+   "t": "MaryAndMax",
+   "pv": "1",
+   "origin": "ai",
+   "shard": true
+  }
+ ],
+ "skipped": [
+  {
+   "id": "Q755715",
+   "t": "Underworld: Rise of the Lycans",
+   "reason": "real poster already present"
+  }
+ ]
+}

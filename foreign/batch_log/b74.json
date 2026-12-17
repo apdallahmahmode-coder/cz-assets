@@ -1,0 +1,265 @@
+{
+ "batch": 74,
+ "installed": [
+  {
+   "id": "Q34779365",
+   "t": "Serenity",
+   "y": 2019,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q55762009",
+   "t": "I Am Mother",
+   "y": 2019,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q59600666",
+   "t": "Brightburn",
+   "y": 2019,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q61951916",
+   "t": "Hustlers",
+   "y": 2019,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q63352729",
+   "t": "I Lost My Body",
+   "y": 2019,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q61456310",
+   "t": "Honeyland",
+   "y": 2019,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q27590807",
+   "t": "Arctic Dogs",
+   "y": 2019,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q60738297",
+   "t": "Minamata",
+   "y": 2020,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q73536996",
+   "t": "Freaky",
+   "y": 2020,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q83973481",
+   "t": "Over the Moon",
+   "y": 2020,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q85811980",
+   "t": "Unhinged",
+   "y": 2020,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q29168508",
+   "t": "Annette",
+   "y": 2021,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q43295469",
+   "t": "Major Grom: Plague Doctor",
+   "y": 2021,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q68549841",
+   "t": "Malignant",
+   "y": 2021,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q74586939",
+   "t": "Stillwater",
+   "y": 2021,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q83952024",
+   "t": "Rumble",
+   "y": 2021,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q83973483",
+   "t": "Cinderella",
+   "y": 2021,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q100701374",
+   "t": "Don't Breathe 2",
+   "y": 2021,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q105907125",
+   "t": "Being the Ricardos",
+   "y": 2021,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q101229556",
+   "t": "Orphan: First Kill",
+   "y": 2022,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q105962844",
+   "t": "Thirteen Lives",
+   "y": 2022,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q21450513",
+   "t": "Paws of Fury: The Legend of Hank",
+   "y": 2022,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q114620212",
+   "t": "Pathaan",
+   "y": 2023,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q116687945",
+   "t": "Monster",
+   "y": 2023,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q107175474",
+   "t": "Spaceman",
+   "y": 2024,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q115917655",
+   "t": "Carry-On",
+   "y": 2024,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q116030637",
+   "t": "Nickel Boys",
+   "y": 2024,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q116032682",
+   "t": "MaXXXine",
+   "y": 2024,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q119549900",
+   "t": "Juror #2",
+   "y": 2024,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q127118129",
+   "t": "Blue Moon",
+   "y": 2025,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q126682448",
+   "t": "Nobody 2",
+   "y": 2025,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q125867250",
+   "t": "Nouvelle Vague",
+   "y": 2025,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q133850188",
+   "t": "Sirāt",
+   "y": 2025,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q117429496",
+   "t": "Hope",
+   "y": 2026,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q124566659",
+   "t": "Mercy",
+   "y": 2026,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q130345436",
+   "t": "Street Fighter",
+   "y": 2026,
+   "pv": "1",
+   "shard": true
+  },
+  {
+   "id": "Q138335503",
+   "t": "Forgotten Island",
+   "y": 2026,
+   "pv": "1",
+   "shard": true
+  }
+ ],
+ "replacements": []
+}
