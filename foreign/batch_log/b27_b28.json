@@ -1,0 +1,265 @@
+{
+ "installed_at": "2026-12-17",
+ "batches": [
+  "27",
+  "28"
+ ],
+ "count": 28,
+ "rejected": [
+  "Q314418"
+ ],
+ "posters": [
+  {
+   "batch": "b27",
+   "id": "Q38689704",
+   "title": "Dolittle",
+   "site": "theposterdb.com",
+   "origin": "fan",
+   "w": 500,
+   "h": 750
+  },
+  {
+   "batch": "b27",
+   "id": "Q62595383",
+   "title": "Promising Young Woman",
+   "site": "theposterdb.com",
+   "origin": "fan",
+   "w": 500,
+   "h": 750
+  },
+  {
+   "batch": "b27",
+   "id": "Q101440388",
+   "title": "Moonfall",
+   "site": "theposterdb.com",
+   "origin": "fan",
+   "w": 500,
+   "h": 750
+  },
+  {
+   "batch": "b27",
+   "id": "Q113360912",
+   "title": "Godzilla x Kong: The New Empire",
+   "site": "theposterdb.com",
+   "origin": "fan",
+   "w": 500,
+   "h": 750
+  },
+  {
+   "batch": "b27",
+   "id": "Q126683577",
+   "title": "Disclosure Day",
+   "site": "theposterdb.com",
+   "origin": "fan",
+   "w": 500,
+   "h": 750
+  },
+  {
+   "batch": "b27",
+   "id": "Q128798957",
+   "title": "Hoppers",
+   "site": "theposterdb.com",
+   "origin": "fan",
+   "w": 500,
+   "h": 750
+  },
+  {
+   "batch": "b27",
+   "id": "Q830778",
+   "title": "Dr. Jekyll and Mr. Hyde",
+   "site": "theposterdb.com",
+   "origin": "fan",
+   "w": 500,
+   "h": 750
+  },
+  {
+   "batch": "b27",
+   "id": "Q780016",
+   "title": "L'Atalante",
+   "site": "theposterdb.com",
+   "origin": "fan",
+   "w": 500,
+   "h": 750
+  },
+  {
+   "batch": "b27",
+   "id": "Q830773",
+   "title": "Key Largo",
+   "site": "theposterdb.com",
+   "origin": "fan",
+   "w": 500,
+   "h": 750
+  },
+  {
+   "batch": "b27",
+   "id": "Q1347783",
+   "title": "Niagara",
+   "site": "theposterdb.com",
+   "origin": "fan",
+   "w": 500,
+   "h": 750
+  },
+  {
+   "batch": "b27",
+   "id": "Q978520",
+   "title": "Written on the Wind",
+   "site": "theposterdb.com",
+   "origin": "fan",
+   "w": 500,
+   "h": 750
+  },
+  {
+   "batch": "b27",
+   "id": "Q1219171",
+   "title": "Fantastic Voyage",
+   "site": "theposterdb.com",
+   "origin": "fan",
+   "w": 500,
+   "h": 750
+  },
+  {
+   "batch": "b28",
+   "id": "Q5493376",
+   "title": "Wait Until Dark",
+   "site": "theposterdb.com",
+   "origin": "fan",
+   "w": 500,
+   "h": 750
+  },
+  {
+   "batch": "b28",
+   "id": "Q1146315",
+   "title": "Take the Money and Run",
+   "site": "theposterdb.com",
+   "origin": "fan",
+   "w": 500,
+   "h": 750
+  },
+  {
+   "batch": "b28",
+   "id": "Q47296",
+   "title": "Family Plot",
+   "site": "theposterdb.com",
+   "origin": "fan",
+   "w": 500,
+   "h": 750
+  },
+  {
+   "batch": "b28",
+   "id": "Q187423",
+   "title": "Zelig",
+   "site": "theposterdb.com",
+   "origin": "fan",
+   "w": 500,
+   "h": 750
+  },
+  {
+   "batch": "b28",
+   "id": "Q506400",
+   "title": "Red Dawn",
+   "site": "theposterdb.com",
+   "origin": "fan",
+   "w": 500,
+   "h": 750
+  },
+  {
+   "batch": "b28",
+   "id": "Q278053",
+   "title": "Labyrinth",
+   "site": "theposterdb.com",
+   "origin": "fan",
+   "w": 500,
+   "h": 750
+  },
+  {
+   "batch": "b28",
+   "id": "Q736788",
+   "title": "Planes, Trains and Automobiles",
+   "site": "theposterdb.com",
+   "origin": "fan",
+   "w": 500,
+   "h": 750
+  },
+  {
+   "batch": "b28",
+   "id": "Q1123006",
+   "title": "Superman IV: The Quest for Peace",
+   "site": "theposterdb.com",
+   "origin": "fan",
+   "w": 500,
+   "h": 750
+  },
+  {
+   "batch": "b28",
+   "id": "Q126652",
+   "title": "Frantic",
+   "site": "theposterdb.com",
+   "origin": "fan",
+   "w": 500,
+   "h": 750
+  },
+  {
+   "batch": "b28",
+   "id": "Q1105359",
+   "title": "Cocktail",
+   "site": "theposterdb.com",
+   "origin": "fan",
+   "w": 500,
+   "h": 750
+  },
+  {
+   "batch": "b28",
+   "id": "Q505135",
+   "title": "Green Card",
+   "site": "theposterdb.com",
+   "origin": "fan",
+   "w": 500,
+   "h": 750
+  },
+  {
+   "batch": "b28",
+   "id": "Q1427222",
+   "title": "Postcards from the Edge",
+   "site": "theposterdb.com",
+   "origin": "fan",
+   "w": 500,
+   "h": 750
+  },
+  {
+   "batch": "b28",
+   "id": "Q118375",
+   "title": "Fried Green Tomatoes",
+   "site": "theposterdb.com",
+   "origin": "fan",
+   "w": 500,
+   "h": 750
+  },
+  {
+   "batch": "b28",
+   "id": "Q847545",
+   "title": "Double Impact",
+   "site": "theposterdb.com",
+   "origin": "fan",
+   "w": 500,
+   "h": 750
+  },
+  {
+   "batch": "b28",
+   "id": "Q748614",
+   "title": "Freddy's Dead: The Final Nightmare",
+   "site": "theposterdb.com",
+   "origin": "fan",
+   "w": 500,
+   "h": 750
+  },
+  {
+   "batch": "b28",
+   "id": "Q39970",
+   "title": "Buffy the Vampire Slayer",
+   "site": "theposterdb.com",
+   "origin": "fan",
+   "w": 500,
+   "h": 750
+  }
+ ]
+}
