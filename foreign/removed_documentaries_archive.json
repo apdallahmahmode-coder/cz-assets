@@ -1,0 +1,4503 @@
+{
+ "at": "2026-12-18",
+ "reason": "user rule: no documentaries and no short films in the app",
+ "count": 293,
+ "works": [
+  {
+   "row": [
+    "Q104750296",
+    "Go, Dog. Go!",
+    2021,
+    "series",
+    162,
+    [
+     "Q16",
+     "Q30"
+    ],
+    1
+   ],
+   "genre": "adventure,comedy,documentary,family",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q155629",
+    "Sesame Street",
+    1969,
+    "series",
+    92,
+    [
+     "Q30"
+    ],
+    2
+   ],
+   "genre": "comedy,documentary,family",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q938985",
+    "Peppa Pig",
+    2004,
+    "series",
+    75,
+    [
+     "Q145"
+    ],
+    2
+   ],
+   "genre": "comedy,documentary,family",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q842306",
+    "Saludos Amigos",
+    1942,
+    "film",
+    74,
+    [
+     "Q30"
+    ],
+    2
+   ],
+   "genre": "action,fantasy,musical,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q331031",
+    "Dora the Explorer",
+    2000,
+    "series",
+    61,
+    [
+     "Q30"
+    ],
+    2
+   ],
+   "genre": "adventure,documentary,family",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q15106029",
+    "Paw Patrol",
+    2013,
+    "series",
+    57,
+    [
+     "Q16"
+    ],
+    2
+   ],
+   "genre": "adventure,comedy,documentary,family",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q888360",
+    "Bob the Builder",
+    1997,
+    "series",
+    56,
+    [
+     "Q145"
+    ],
+    2
+   ],
+   "genre": "comedy,documentary,family",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q6803111",
+    "Me at the zoo",
+    2005,
+    "film",
+    53,
+    [
+     "Q30"
+    ],
+    2
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q213588",
+    "Barney & Friends",
+    1992,
+    "series",
+    51,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "genre": "documentary,family",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q267176",
+    "Roundhay Garden Scene",
+    1888,
+    "film",
+    50,
+    [
+     "Q21",
+     "Q145",
+     "Q174193"
+    ],
+    2
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q221852",
+    "Fahrenheit 9/11",
+    2004,
+    "film",
+    49,
+    [
+     "Q30"
+    ],
+    2
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q204670",
+    "An Inconvenient Truth",
+    2006,
+    "film",
+    49,
+    [
+     "Q30"
+    ],
+    2
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q2572813",
+    "Fireman Sam",
+    1987,
+    "series",
+    48,
+    [
+     "Q145"
+    ],
+    2
+   ],
+   "genre": "documentary,family",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q156497",
+    "Triumph of the Will",
+    1935,
+    "film",
+    46,
+    [
+     "Q1206012"
+    ],
+    2
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1143800",
+    "Postman Pat",
+    1981,
+    "series",
+    46,
+    [
+     "Q145"
+    ],
+    2
+   ],
+   "genre": "documentary,family",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q640403",
+    "LazyTown",
+    2004,
+    "series",
+    44,
+    [
+     "Q189"
+    ],
+    1
+   ],
+   "genre": "fantasy,documentary,family",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q829250",
+    "Man with a Movie Camera",
+    1929,
+    "film",
+    43,
+    [
+     "Q15180"
+    ],
+    2
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q761952",
+    "L'Arrivée d'un train en gare de La Ciotat",
+    1896,
+    "film",
+    43,
+    [
+     "Q142"
+    ],
+    2
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q23829",
+    "The Office",
+    2001,
+    "series",
+    42,
+    [
+     "Q145"
+    ],
+    1
+   ],
+   "genre": "comedy,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q116542843",
+    "20 Days in Mariupol",
+    2023,
+    "film",
+    41,
+    [
+     "Q30",
+     "Q212"
+    ],
+    2
+   ],
+   "genre": "war,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q24841899",
+    "Super Wings",
+    2014,
+    "series",
+    41,
+    [
+     "Q884",
+     "Q30",
+     "Q148"
+    ],
+    2
+   ],
+   "genre": "adventure,documentary,family",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q330113",
+    "March of the Penguins",
+    2005,
+    "film",
+    40,
+    [
+     "Q142"
+    ],
+    2
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q918401",
+    "Nanook of the North",
+    1922,
+    "film",
+    40,
+    [
+     "Q30",
+     "Q142"
+    ],
+    1
+   ],
+   "genre": "drama,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1127828",
+    "Koyaanisqatsi",
+    1982,
+    "film",
+    40,
+    [
+     "Q30"
+    ],
+    2
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q5174583",
+    "Cosmos: A Spacetime Odyssey",
+    2014,
+    "series",
+    40,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q247869",
+    "60 Minutes",
+    1968,
+    "series",
+    39,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q866368",
+    "Cosmos: A Personal Voyage",
+    1980,
+    "series",
+    38,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q81668633",
+    "Hero Elementary",
+    2020,
+    "series",
+    38,
+    [
+     "Q16",
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "action,adventure,fantasy,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q44447",
+    "Michael Jackson's This Is It",
+    2009,
+    "film",
+    37,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "genre": "musical,documentary,biography",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q160793",
+    "Waltz with Bashir",
+    2008,
+    "film",
+    37,
+    [
+     "Q801",
+     "Q142",
+     "Q145",
+     "Q183"
+    ],
+    1
+   ],
+   "genre": "war,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q8665",
+    "Workers Leaving the Lumière Factory",
+    1895,
+    "film",
+    37,
+    [
+     "Q142"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q165394",
+    "Bowling for Columbine",
+    2002,
+    "film",
+    36,
+    [
+     "Q16",
+     "Q30",
+     "Q183"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q186014",
+    "Zeitgeist: The Movie",
+    2007,
+    "film",
+    36,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "genre": "war,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q158069",
+    "Olympia",
+    1938,
+    "film",
+    35,
+    [
+     "Q1206012"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q2471434",
+    "Victory Through Air Power",
+    1943,
+    "film",
+    35,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "genre": "action,war,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q99671372",
+    "Borat Subsequent Moviefilm",
+    2020,
+    "film",
+    35,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "genre": "comedy,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q494748",
+    "Mickey Mouse Clubhouse",
+    2006,
+    "series",
+    35,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "adventure,fantasy,comedy,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q629174",
+    "Peep and the Big Wide World",
+    2004,
+    "series",
+    35,
+    [
+     "Q16",
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "comedy,documentary,family",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q21043336",
+    "Nature Cat",
+    2015,
+    "series",
+    35,
+    [
+     "Q16",
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "adventure,comedy,musical,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1059540",
+    "Caesar Must Die",
+    2012,
+    "film",
+    34,
+    [
+     "Q38"
+    ],
+    1
+   ],
+   "genre": "crime,drama,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1277684",
+    "Earthlings",
+    2005,
+    "film",
+    34,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q470705",
+    "Blacksmith Scene",
+    1893,
+    "film",
+    34,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q382882",
+    "Sicko",
+    2007,
+    "film",
+    33,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q640395",
+    "Truth in Numbers? Everything, According to Wikipedia",
+    2010,
+    "film",
+    33,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q949429",
+    "Justin Bieber: Never Say Never",
+    2011,
+    "film",
+    32,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary,biography",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q60795735",
+    "Leaving Neverland",
+    2019,
+    "film",
+    32,
+    [
+     "Q30",
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1768520",
+    "Twenty Minutes of Love",
+    1914,
+    "film",
+    32,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "comedy",
+   "why": "short"
+  },
+  {
+   "row": [
+    "Q287708",
+    "Searching for Sugar Man",
+    2012,
+    "film",
+    31,
+    [
+     "Q34",
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "documentary,biography",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q591709",
+    "Religulous",
+    2008,
+    "film",
+    31,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q637087",
+    "Home",
+    2009,
+    "film",
+    31,
+    [
+     "Q142"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q19803462",
+    "Amy",
+    2015,
+    "film",
+    31,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "drama,musical,documentary,biography",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q131976228",
+    "Mr. Nobody Against Putin",
+    2025,
+    "film",
+    31,
+    [
+     "Q35",
+     "Q183",
+     "Q213"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1349311",
+    "Dinosaur Train",
+    2009,
+    "series",
+    31,
+    [
+     "Q334",
+     "Q16",
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "adventure,fantasy,musical,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q738662",
+    "Super Size Me",
+    2004,
+    "film",
+    30,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q786585",
+    "Sweet and Lowdown",
+    1999,
+    "film",
+    30,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "comedy,drama,musical,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1983441",
+    "Newark Athlete",
+    1891,
+    "film",
+    30,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q377165",
+    "Planet Earth",
+    2006,
+    "series",
+    30,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q785773",
+    "The 11th Hour",
+    2007,
+    "film",
+    29,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q911699",
+    "Pumping Iron",
+    1977,
+    "film",
+    29,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary,sport",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q104906978",
+    "Putin's Palace",
+    2021,
+    "film",
+    29,
+    [
+     "Q159"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q124440294",
+    "No Other Land",
+    2024,
+    "film",
+    29,
+    [
+     "Q20"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q141336617",
+    "You Can See Everything",
+    2026,
+    "film",
+    29,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q76450209",
+    "Flee",
+    2021,
+    "film",
+    29,
+    [
+     "Q20",
+     "Q30",
+     "Q29",
+     "Q34",
+     "Q35",
+     "Q33",
+     "Q38",
+     "Q55",
+     "Q142",
+     "Q191",
+     "Q215"
+    ],
+    0
+   ],
+   "genre": "animation,drama,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q327027",
+    "Pina",
+    2011,
+    "film",
+    28,
+    [
+     "Q142",
+     "Q183"
+    ],
+    0
+   ],
+   "genre": "musical,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q169558",
+    "Pink Floyd: Live at Pompeii",
+    1972,
+    "film",
+    28,
+    [
+     "Q31",
+     "Q142",
+     "Q145",
+     "Q183"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q745841",
+    "Queen on Fire – Live at the Bowl",
+    2004,
+    "film",
+    28,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "musical,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1438966",
+    "Häxan",
+    1922,
+    "film",
+    28,
+    [
+     "Q34",
+     "Q35"
+    ],
+    0
+   ],
+   "genre": "fantasy,horror,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q18218448",
+    "Citizenfour",
+    2014,
+    "film",
+    28,
+    [
+     "Q30",
+     "Q145",
+     "Q183"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q26869689",
+    "Before the Flood",
+    2016,
+    "film",
+    28,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q48818107",
+    "22 July",
+    2018,
+    "film",
+    28,
+    [
+     "Q20",
+     "Q30",
+     "Q189"
+    ],
+    0
+   ],
+   "genre": "thriller,crime,drama,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q147530",
+    "Zapruder film",
+    1963,
+    "film",
+    28,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1210171",
+    "Dickson Greeting",
+    1891,
+    "film",
+    28,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1854297",
+    "Monkeyshines",
+    1889,
+    "film",
+    28,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q472197",
+    "The Secret",
+    2006,
+    "film",
+    27,
+    [
+     "Q408",
+     "Q30"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q645931",
+    "Inside Job",
+    2010,
+    "film",
+    27,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q7712287",
+    "The Act of Killing",
+    2012,
+    "film",
+    27,
+    [
+     "Q20",
+     "Q35",
+     "Q145"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q13370821",
+    "The Missing Picture",
+    2013,
+    "film",
+    27,
+    [
+     "Q424",
+     "Q142"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q29733",
+    "Apollo 18",
+    2011,
+    "film",
+    27,
+    [
+     "Q16",
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "scifi,horror,thriller,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q797978",
+    "Le Repas de bébé",
+    1895,
+    "film",
+    27,
+    [
+     "Q142"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q2913387",
+    "London's Trafalgar Square",
+    1890,
+    "film",
+    27,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q110207138",
+    "Harry Potter 20th Anniversary: Return to Hogwarts",
+    2022,
+    "film",
+    27,
+    [
+     "Q30",
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "drama,documentary,family",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q610756",
+    "Roary the Racing Car",
+    2007,
+    "series",
+    27,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "fantasy,documentary,family",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q4483653",
+    "The Fixies",
+    2010,
+    "series",
+    27,
+    [
+     "Q159"
+    ],
+    0
+   ],
+   "genre": "adventure,comedy,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q847599",
+    "The Last Waltz",
+    1978,
+    "film",
+    26,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q700206",
+    "Der Sieg des Glaubens",
+    1933,
+    "film",
+    26,
+    [
+     "Q7318",
+     "Q183"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1156089",
+    "Soul Surfer",
+    2011,
+    "film",
+    26,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "drama,documentary,sport,biography",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1300148",
+    "Food, Inc.",
+    2008,
+    "film",
+    26,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1199262",
+    "Katy Perry: Part of Me",
+    2012,
+    "film",
+    26,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "genre": "musical,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q22238173",
+    "Fire at Sea",
+    2016,
+    "film",
+    26,
+    [
+     "Q38",
+     "Q142"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q61456310",
+    "Honeyland",
+    2019,
+    "film",
+    26,
+    [
+     "Q221"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q99191029",
+    "The Social Dilemma",
+    2020,
+    "film",
+    26,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "genre": "drama,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q2501910",
+    "Ancient Aliens",
+    2009,
+    "series",
+    26,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q88306935",
+    "Tiger King: Murder, Mayhem and Madness",
+    2020,
+    "series",
+    26,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "crime,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q514170",
+    "Baraka",
+    1992,
+    "film",
+    25,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q754855",
+    "Capitalism: A Love Story",
+    2009,
+    "film",
+    25,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q956288",
+    "Woodstock",
+    1970,
+    "film",
+    25,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "genre": "musical,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1417721",
+    "Man on Wire",
+    2008,
+    "film",
+    25,
+    [
+     "Q30",
+     "Q145"
+    ],
+    1
+   ],
+   "genre": "documentary,biography",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1720765",
+    "Shoah",
+    1985,
+    "film",
+    25,
+    [
+     "Q142"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q77833628",
+    "Miss Americana",
+    2020,
+    "film",
+    25,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q131785610",
+    "2000 Meters to Andriivka",
+    2025,
+    "film",
+    25,
+    [
+     "Q212"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q141168534",
+    "NAZA",
+    2026,
+    "film",
+    25,
+    [
+     "Q145"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1140582",
+    "Seconds From Disaster",
+    2004,
+    "series",
+    25,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q29474217",
+    "Genius",
+    2017,
+    "series",
+    25,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1215265",
+    "Octonauts",
+    2010,
+    "series",
+    25,
+    [
+     "Q27",
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "adventure,documentary,family",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q289648",
+    "The Silent World",
+    1956,
+    "film",
+    24,
+    [
+     "Q38",
+     "Q142"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q466846",
+    "The Fog of War",
+    2003,
+    "film",
+    24,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "genre": "documentary,biography",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1211833",
+    "The Cove",
+    2009,
+    "film",
+    24,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q18395479",
+    "Virunga",
+    2014,
+    "film",
+    24,
+    [
+     "Q974",
+     "Q145"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q374037",
+    "Max & Ruby",
+    2002,
+    "series",
+    24,
+    [
+     "Q16"
+    ],
+    0
+   ],
+   "genre": "comedy,documentary,family",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1460748",
+    "Timmy Time",
+    2009,
+    "series",
+    24,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "comedy,documentary,family",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q96377160",
+    "Elinor Wonders Why",
+    2020,
+    "series",
+    24,
+    [
+     "Q16",
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "adventure,musical,documentary,family",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q2738999",
+    "Clifford the Big Red Dog",
+    2000,
+    "series",
+    24,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "fantasy,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q2912298",
+    "Martha Speaks",
+    2008,
+    "series",
+    24,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "comedy,documentary,family",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q383867",
+    "Africa Addio",
+    1966,
+    "film",
+    23,
+    [
+     "Q38"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q187561",
+    "Madonna: Truth or Dare",
+    1991,
+    "film",
+    23,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1061895",
+    "Chang",
+    1927,
+    "film",
+    23,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q16736285",
+    "The Salt of the Earth",
+    2014,
+    "film",
+    23,
+    [
+     "Q38",
+     "Q142",
+     "Q155"
+    ],
+    1
+   ],
+   "genre": "documentary,biography",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q18206270",
+    "Cowspiracy: The Sustainability Secret",
+    2014,
+    "film",
+    23,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q24672271",
+    "Kedi",
+    2016,
+    "film",
+    23,
+    [
+     "Q30",
+     "Q43",
+     "Q183"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1139262",
+    "Playing Cards",
+    1896,
+    "film",
+    23,
+    [
+     "Q142"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q706373",
+    "Night and Fog",
+    1956,
+    "film",
+    23,
+    [
+     "Q142"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q11766965",
+    "Man Walking Around a Corner",
+    1887,
+    "film",
+    23,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q839331",
+    "Walking with Beasts",
+    2001,
+    "series",
+    23,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q797907",
+    "Cops",
+    1989,
+    "series",
+    23,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1041635",
+    "Team Umizoomi",
+    2010,
+    "series",
+    23,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "adventure,comedy,documentary,family",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q499144",
+    "Duck and Cover",
+    1952,
+    "film",
+    22,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "action,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q432102",
+    "Shine a Light",
+    2008,
+    "film",
+    22,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q549263",
+    "The Last Exorcism",
+    2010,
+    "film",
+    22,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "horror,thriller,drama,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q836626",
+    "Rock in Rio",
+    2002,
+    "film",
+    22,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q739858",
+    "The Soviet Story",
+    2008,
+    "film",
+    22,
+    [
+     "Q211"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1569662",
+    "Roger & Me",
+    1989,
+    "film",
+    22,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q3019162",
+    "TPB AFK",
+    2013,
+    "film",
+    22,
+    [
+     "Q34"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q4922844",
+    "Blackfish",
+    2013,
+    "film",
+    22,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q7137311",
+    "Paris Is Burning",
+    1990,
+    "film",
+    22,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q27038025",
+    "I Am Not Your Negro",
+    2016,
+    "film",
+    22,
+    [
+     "Q142"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q57414487",
+    "They Shall Not Grow Old",
+    2018,
+    "film",
+    22,
+    [
+     "Q664",
+     "Q145"
+    ],
+    1
+   ],
+   "genre": "war,documentary,history",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q110795287",
+    "The Tinder Swindler",
+    2022,
+    "film",
+    22,
+    [
+     "Q145"
+    ],
+    1
+   ],
+   "genre": "crime,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q117705910",
+    "Four Daughters",
+    2023,
+    "film",
+    22,
+    [
+     "Q851",
+     "Q948",
+     "Q142",
+     "Q183"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1043760",
+    "Carmencita",
+    1894,
+    "film",
+    22,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1518267",
+    "The Photographical Congress Arrives in Lyon",
+    1895,
+    "film",
+    22,
+    [
+     "Q142"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q3479889",
+    "Annabelle Serpentine Dance",
+    1895,
+    "film",
+    22,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q60747233",
+    "Our Planet",
+    2019,
+    "series",
+    22,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q62334008",
+    "Let's Go Luna!",
+    2018,
+    "series",
+    22,
+    [
+     "Q16",
+     "Q27",
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "comedy,documentary,family",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q493416",
+    "Animals Are Beautiful People",
+    1974,
+    "film",
+    21,
+    [
+     "Q258",
+     "Q30"
+    ],
+    1
+   ],
+   "genre": "comedy,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q632362",
+    "Berlin: Symphony of a Metropolis",
+    1927,
+    "film",
+    21,
+    [
+     "Q183"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q534785",
+    "Senna",
+    2010,
+    "film",
+    21,
+    [
+     "Q145"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q748924",
+    "The Living Desert",
+    1953,
+    "film",
+    21,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q774269",
+    "Buena Vista Social Club",
+    1999,
+    "film",
+    21,
+    [
+     "Q30",
+     "Q142",
+     "Q145",
+     "Q183"
+    ],
+    0
+   ],
+   "genre": "musical,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1067409",
+    "Grizzly Man",
+    2005,
+    "film",
+    21,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "genre": "documentary,biography",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1152330",
+    "A Dog's Life",
+    1962,
+    "film",
+    21,
+    [
+     "Q38"
+    ],
+    0
+   ],
+   "genre": "drama,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q983912",
+    "Ghosts of the Abyss",
+    2003,
+    "film",
+    21,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q911945",
+    "Hannah Montana and Miley Cyrus: Best of Both Worlds Concert",
+    2008,
+    "film",
+    21,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "comedy,musical,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1352613",
+    "Let It Be",
+    1970,
+    "film",
+    21,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1321023",
+    "Some Kind of Monster",
+    2004,
+    "film",
+    21,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1772403",
+    "The Times of Harvey Milk",
+    1984,
+    "film",
+    21,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1858285",
+    "Moscow Strikes Back",
+    1942,
+    "film",
+    21,
+    [
+     "Q15180"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q12047658",
+    "Walking with Dinosaurs",
+    2013,
+    "film",
+    21,
+    [
+     "Q408",
+     "Q30",
+     "Q145"
+    ],
+    1
+   ],
+   "genre": "action,animation,documentary,family",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q89186326",
+    "Collective",
+    2019,
+    "film",
+    21,
+    [
+     "Q32",
+     "Q218"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q113445202",
+    "All the Beauty and the Bloodshed",
+    2022,
+    "film",
+    21,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "genre": "documentary,biography",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q124319816",
+    "Dahomey",
+    2024,
+    "film",
+    21,
+    [
+     "Q962",
+     "Q1041",
+     "Q142"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q999681",
+    "Bucking Broncho",
+    1894,
+    "film",
+    21,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q2606896",
+    "Land Without Bread",
+    1933,
+    "film",
+    21,
+    [
+     "Q29",
+     "Q142"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q2563406",
+    "Corbett and Courtney Before the Kinetograph",
+    1894,
+    "film",
+    21,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary,sport",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q4532029",
+    "Annie Oakley",
+    1894,
+    "film",
+    21,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary,sport",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q27037977",
+    "The White Helmets",
+    2016,
+    "film",
+    21,
+    [
+     "Q145"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q158159",
+    "Life After People",
+    2008,
+    "series",
+    21,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "scifi,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q886105",
+    "Blue's Clues",
+    1996,
+    "series",
+    21,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q926012",
+    "Walking with Monsters",
+    2005,
+    "series",
+    21,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q2499084",
+    "Through the Wormhole",
+    2010,
+    "series",
+    21,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q85807688",
+    "The Last Dance",
+    2020,
+    "series",
+    21,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q88532913",
+    "The Beatles: Get Back",
+    2021,
+    "series",
+    21,
+    [
+     "Q664",
+     "Q30",
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q12766",
+    "The World at War",
+    1973,
+    "series",
+    21,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q2576777",
+    "Cyberchase",
+    2002,
+    "series",
+    21,
+    [
+     "Q16",
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "scifi,documentary,family",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q290796",
+    "Sans Soleil",
+    1983,
+    "film",
+    20,
+    [
+     "Q142"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q185977",
+    "Zeitgeist: Moving Forward",
+    2011,
+    "film",
+    20,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q507285",
+    "Lumière and Company",
+    1995,
+    "film",
+    20,
+    [
+     "Q29",
+     "Q34",
+     "Q35",
+     "Q142",
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q819105",
+    "Earth",
+    2007,
+    "film",
+    20,
+    [
+     "Q30",
+     "Q145",
+     "Q183"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1119322",
+    "Exit Through the Gift Shop",
+    2010,
+    "film",
+    20,
+    [
+     "Q30",
+     "Q145"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1345585",
+    "Breach",
+    2007,
+    "film",
+    20,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "genre": "action,thriller,drama,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1193633",
+    "The Fox and the Child",
+    2007,
+    "film",
+    20,
+    [
+     "Q142"
+    ],
+    0
+   ],
+   "genre": "adventure,drama,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1435107",
+    "Revolution OS",
+    2001,
+    "film",
+    20,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "comedy,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q2075458",
+    "Life in a Day",
+    2011,
+    "film",
+    20,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "genre": "drama,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q2421176",
+    "A Jihad for Love",
+    2007,
+    "film",
+    20,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q2616730",
+    "Hubble",
+    2010,
+    "film",
+    20,
+    [
+     "Q16",
+     "Q30"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q2902340",
+    "5 Broken Cameras",
+    2011,
+    "film",
+    20,
+    [
+     "Q23792",
+     "Q142"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q18603034",
+    "Kurt Cobain: Montage of Heck",
+    2015,
+    "film",
+    20,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary,biography",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q20740043",
+    "Where to Invade Next",
+    2016,
+    "film",
+    20,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q29406094",
+    "Faces Places",
+    2017,
+    "film",
+    20,
+    [
+     "Q142"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q42586642",
+    "Slovo House",
+    2017,
+    "film",
+    20,
+    [
+     "Q212"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q58814632",
+    "Free Solo",
+    2018,
+    "film",
+    20,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q63406121",
+    "For Sama",
+    2019,
+    "film",
+    20,
+    [
+     "Q858",
+     "Q145"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q61269467",
+    "Period. End of Sentence.",
+    2018,
+    "film",
+    20,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q122160859",
+    "Taylor Swift: The Eras Tour",
+    2023,
+    "film",
+    20,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q124364998",
+    "Porcelain War",
+    2024,
+    "film",
+    20,
+    [
+     "Q408",
+     "Q30",
+     "Q212"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q137441669",
+    "Melania",
+    2026,
+    "film",
+    20,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1001996",
+    "Buffalo Dance",
+    1894,
+    "film",
+    20,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1518287",
+    "La Mer",
+    1895,
+    "film",
+    20,
+    [
+     "Q142"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1570686",
+    "Partie de cartes",
+    1896,
+    "film",
+    20,
+    [
+     "Q142"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q2456767",
+    "Saved from the Titanic",
+    1912,
+    "film",
+    20,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "thriller,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1989298",
+    "Leisurely Pedestrians, Open Topped Buses and Hansom Cabs with Trotting Horses",
+    1889,
+    "film",
+    20,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1518781",
+    "La Voltige",
+    1895,
+    "film",
+    20,
+    [
+     "Q142"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q15271061",
+    "Annabelle Butterfly Dance",
+    1894,
+    "film",
+    20,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q104193683",
+    "Marvel Studios: Legends",
+    2021,
+    "series",
+    20,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "action,adventure,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q557913",
+    "Deadliest Catch",
+    2005,
+    "series",
+    19,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q2088263",
+    "How It's Made",
+    2001,
+    "series",
+    19,
+    [
+     "Q16",
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q21784198",
+    "Making a Murderer",
+    2015,
+    "series",
+    19,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q62002541",
+    "Formula 1: Drive to Survive",
+    2019,
+    "series",
+    19,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q105553928",
+    "Marvel Studios: Assembled",
+    2021,
+    "series",
+    19,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1315767",
+    "Dragon Tales",
+    1999,
+    "series",
+    19,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary,family",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q26833897",
+    "Rainbow Ruby",
+    2016,
+    "series",
+    19,
+    [
+     "Q884",
+     "Q148"
+    ],
+    0
+   ],
+   "genre": "comedy,documentary,family",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q16547115",
+    "Super Why!",
+    2007,
+    "series",
+    19,
+    [
+     "Q16",
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "action,adventure,fantasy,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q24605",
+    "The Future Is Wild",
+    2002,
+    "series",
+    18,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "scifi,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1442293",
+    "Sid the Science Kid",
+    2008,
+    "series",
+    18,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary,family",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q610304",
+    "Apocalypse: The Second World War",
+    2009,
+    "series",
+    18,
+    [
+     "Q142"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q24514708",
+    "O.J.: Made in America",
+    2016,
+    "series",
+    18,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q924889",
+    "The Power of Nightmares",
+    2004,
+    "series",
+    17,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1366603",
+    "Once Upon a Time...",
+    1978,
+    "series",
+    17,
+    [
+     "Q31",
+     "Q55"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q5182408",
+    "Crashbox",
+    1999,
+    "series",
+    17,
+    [
+     "Q16",
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary,family",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1434624",
+    "Simon's Cat",
+    2008,
+    "series",
+    17,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "comedy,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q260213",
+    "Breaking the Magician's Code: Magic's Biggest Secrets Finally Revealed",
+    1997,
+    "series",
+    16,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q848941",
+    "Brainiac: Science Abuse",
+    2003,
+    "series",
+    16,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1710184",
+    "Life",
+    2009,
+    "series",
+    16,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q24034578",
+    "Planet Earth II",
+    2016,
+    "series",
+    16,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q107233698",
+    "Clarkson's Farm",
+    2021,
+    "series",
+    16,
+    [
+     "Q21"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q782654",
+    "Wheeler Dealers",
+    2003,
+    "series",
+    15,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q923497",
+    "Walking with Cavemen",
+    2003,
+    "series",
+    15,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1055793",
+    "Long Way Round",
+    2004,
+    "series",
+    15,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q2533567",
+    "Histoire(s) du cinéma",
+    1998,
+    "series",
+    15,
+    [
+     "Q39",
+     "Q142"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q50822507",
+    "Wild Wild Country",
+    2018,
+    "series",
+    15,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q80546046",
+    "Don't F**k with Cats: Hunting an Internet Killer",
+    2019,
+    "series",
+    15,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "crime,drama,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q113541172",
+    "Bugs Bunny Builders",
+    2022,
+    "series",
+    15,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "adventure,comedy,documentary,family",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q39052390",
+    "True and the Rainbow Kingdom",
+    2017,
+    "series",
+    15,
+    [
+     "Q16",
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "adventure,fantasy,documentary,family",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q2817988",
+    "64 Zoo Lane",
+    1999,
+    "series",
+    15,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "fantasy,horror,documentary,family",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q151788",
+    "Die Sendung mit der Maus",
+    2025,
+    "series",
+    14,
+    [
+     "Q183"
+    ],
+    0
+   ],
+   "genre": "documentary,family",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q431555",
+    "Prehistoric Park",
+    2006,
+    "series",
+    14,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q626953",
+    "The Universe",
+    2007,
+    "series",
+    14,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q559669",
+    "Frozen Planet",
+    2011,
+    "series",
+    14,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q3243445",
+    "Ghost Adventures",
+    2008,
+    "series",
+    14,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q12965797",
+    "Kapuso Mo, Jessica Soho",
+    2004,
+    "series",
+    14,
+    [
+     "Q928"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q107469370",
+    "How to Become a Tyrant",
+    2021,
+    "series",
+    14,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q6522581",
+    "Lenin was a mushroom",
+    1991,
+    "series",
+    14,
+    [
+     "Q15180"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q30278607",
+    "The Putin Interviews",
+    2017,
+    "series",
+    14,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1004608",
+    "Penn & Teller: Bullshit!",
+    2003,
+    "series",
+    13,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "comedy,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q2034748",
+    "Sea Monsters",
+    2003,
+    "series",
+    13,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q2277578",
+    "The Crocodile Hunter",
+    1996,
+    "series",
+    13,
+    [
+     "Q408",
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q2486156",
+    "Big, Bigger, Biggest",
+    2008,
+    "series",
+    13,
+    [
+     "Q30",
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q2842976",
+    "American Masters",
+    1986,
+    "series",
+    13,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary,biography",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q86750416",
+    "Cosmos: Possible Worlds",
+    2020,
+    "series",
+    13,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q3058330",
+    "Little Bill",
+    1999,
+    "series",
+    13,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q2451207",
+    "Franny's Feet",
+    2003,
+    "series",
+    13,
+    [
+     "Q16"
+    ],
+    0
+   ],
+   "genre": "fantasy,documentary,family",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q573095",
+    "Dinosaur Planet",
+    2003,
+    "series",
+    13,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1760065",
+    "The Century of the Self",
+    2002,
+    "series",
+    13,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1507717",
+    "Survivorman",
+    2004,
+    "series",
+    13,
+    [
+     "Q16"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1169496",
+    "The Life of Birds",
+    1998,
+    "series",
+    12,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q3558962",
+    "The Untold History of the United States",
+    2012,
+    "series",
+    12,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q2669457",
+    "The Unknown War",
+    1978,
+    "series",
+    12,
+    [
+     "Q15180"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q2894569",
+    "Frontline",
+    1983,
+    "series",
+    12,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q15994946",
+    "Brain Games",
+    2011,
+    "series",
+    12,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q20164367",
+    "Chef's Table",
+    2015,
+    "series",
+    12,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q27230249",
+    "Paquita Salas",
+    2016,
+    "series",
+    12,
+    [
+     "Q29"
+    ],
+    0
+   ],
+   "genre": "comedy,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q124047387",
+    "Dora",
+    2024,
+    "series",
+    12,
+    [
+     "Q16",
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary,family",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1476764",
+    "Higglytown Heroes",
+    2004,
+    "series",
+    12,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary,family",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q19650381",
+    "Hey Duggee",
+    2014,
+    "series",
+    12,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "comedy,documentary,family",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q658496",
+    "MegaStructures",
+    2004,
+    "series",
+    11,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1096049",
+    "Classic Albums",
+    1992,
+    "series",
+    11,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1181270",
+    "Death Valley",
+    2011,
+    "series",
+    11,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "horror,comedy,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1646474",
+    "The Blue Planet",
+    2001,
+    "series",
+    11,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q597325",
+    "Globe Trekker",
+    1994,
+    "series",
+    11,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q2121677",
+    "To Catch a Predator",
+    2004,
+    "series",
+    11,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q2985293",
+    "Who Do You Think You Are?",
+    2004,
+    "series",
+    11,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q3374761",
+    "An Idiot Abroad",
+    2010,
+    "series",
+    11,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q4176136",
+    "Yeralash",
+    1974,
+    "series",
+    11,
+    [
+     "Q15180",
+     "Q159"
+    ],
+    0
+   ],
+   "genre": "comedy,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q3028463",
+    "Dinosaur Revolution",
+    2011,
+    "series",
+    11,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q54828317",
+    "Explained",
+    2018,
+    "series",
+    11,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q2428733",
+    "Great South Africans",
+    2004,
+    "series",
+    11,
+    [
+     "Q258"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1263888",
+    "Animal Face-Off",
+    2004,
+    "series",
+    11,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q277519",
+    "Meerkat Manor",
+    2005,
+    "series",
+    10,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q795330",
+    "The Sky at Night",
+    1957,
+    "series",
+    10,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q430383",
+    "De Grootste Nederlander",
+    2004,
+    "series",
+    10,
+    [
+     "Q55"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q672443",
+    "The Civil War",
+    1990,
+    "series",
+    10,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1247810",
+    "Panorama",
+    1953,
+    "series",
+    10,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1094497",
+    "Civilisation",
+    1969,
+    "series",
+    10,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1192296",
+    "The Ascent of Man",
+    1973,
+    "series",
+    10,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1455489",
+    "Medical Detectives",
+    1996,
+    "series",
+    10,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1823027",
+    "River Monsters",
+    2008,
+    "series",
+    10,
+    [
+     "Q30",
+     "Q145"
+    ],
+    1
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q1969628",
+    "Worst-Case Scenario",
+    2010,
+    "series",
+    10,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "adventure,documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q3706069",
+    "Destroyed in Seconds",
+    2008,
+    "series",
+    10,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q2985552",
+    "Deadliest Warrior",
+    2009,
+    "series",
+    10,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q13582214",
+    "How the Universe Works",
+    2010,
+    "series",
+    10,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q326564",
+    "Rupert Bear, Follow the Magic...",
+    2006,
+    "series",
+    10,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "genre": "documentary,family",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q2663963",
+    "Otogi Manga Calendar",
+    1961,
+    "series",
+    10,
+    [
+     "Q17"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q454619",
+    "Mapping the World",
+    1990,
+    "series",
+    10,
+    [
+     "Q142",
+     "Q183"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  },
+  {
+   "row": [
+    "Q497708",
+    "C'est pas sorcier",
+    1993,
+    "series",
+    10,
+    [
+     "Q142"
+    ],
+    0
+   ],
+   "genre": "documentary",
+   "why": "documentary"
+  }
+ ]
+}
