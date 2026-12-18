@@ -1,0 +1,555 @@
+[
+ {
+  "qid": "Q333637",
+  "title": "Well, Just You Wait!",
+  "year": 1969,
+  "genre": "adventure,comedy",
+  "poster": 2
+ },
+ {
+  "qid": "Q28561715",
+  "title": "The Secret Life of Pets 2",
+  "year": 2019,
+  "genre": "comedy",
+  "poster": 2
+ },
+ {
+  "qid": "Q113547547",
+  "title": "The Garfield Movie",
+  "year": 2024,
+  "genre": "comedy",
+  "poster": 2
+ },
+ {
+  "qid": "Q61740797",
+  "title": "Wish Dragon",
+  "year": 2021,
+  "genre": "comedy",
+  "poster": 1
+ },
+ {
+  "qid": "Q30750216",
+  "title": "Shrek 5",
+  "year": 2027,
+  "genre": "fantasy,comedy",
+  "poster": 0
+ },
+ {
+  "qid": "Q110152284",
+  "title": "Spider-Man: Beyond the Spider-Verse",
+  "year": 2027,
+  "genre": "action,adventure",
+  "poster": 1
+ },
+ {
+  "qid": "Q51867653",
+  "title": "Goosebumps 2: Haunted Halloween",
+  "year": 2018,
+  "genre": "horror,comedy",
+  "poster": 0
+ },
+ {
+  "qid": "Q128809323",
+  "title": "The Angry Birds Movie 3",
+  "year": 2026,
+  "genre": "comedy",
+  "poster": 1
+ },
+ {
+  "qid": "Q30963297",
+  "title": "Mr Jones",
+  "year": 2019,
+  "genre": "thriller,drama,biography",
+  "poster": 0
+ },
+ {
+  "qid": "Q60737563",
+  "title": "Fantasy Island",
+  "year": 2020,
+  "genre": "adventure,horror",
+  "poster": 0
+ },
+ {
+  "qid": "Q85323361",
+  "title": "Tick, Tick... Boom!",
+  "year": 2021,
+  "genre": "musical",
+  "poster": 0
+ },
+ {
+  "qid": "Q815606",
+  "title": "Red Cliff",
+  "year": 2008,
+  "genre": "action,history",
+  "poster": 0
+ },
+ {
+  "qid": "Q120758628",
+  "title": "Abigail",
+  "year": 2024,
+  "genre": "scifi,horror",
+  "poster": 0
+ },
+ {
+  "qid": "Q531340",
+  "title": "Ghajini",
+  "year": 2008,
+  "genre": "action,thriller,romance,drama",
+  "poster": 0
+ },
+ {
+  "qid": "Q60178661",
+  "title": "Black Mirror: Bandersnatch",
+  "year": 2018,
+  "genre": "scifi,drama",
+  "poster": 0
+ },
+ {
+  "qid": "Q113300899",
+  "title": "The Crow",
+  "year": 2024,
+  "genre": "action,adventure,fantasy,horror",
+  "poster": 1
+ },
+ {
+  "qid": "Q131549006",
+  "title": "Anaconda",
+  "year": 2025,
+  "genre": "action,adventure,comedy",
+  "poster": 0
+ },
+ {
+  "qid": "Q73536996",
+  "title": "Freaky",
+  "year": 2020,
+  "genre": "horror,comedy",
+  "poster": 1
+ },
+ {
+  "qid": "Q83952024",
+  "title": "Rumble",
+  "year": 2021,
+  "genre": "comedy",
+  "poster": 1
+ },
+ {
+  "qid": "Q28233477",
+  "title": "Sahara",
+  "year": 2017,
+  "genre": "adventure,animation,romance,comedy",
+  "poster": 0
+ },
+ {
+  "qid": "Q121085761",
+  "title": "Den of Thieves 2: Pantera",
+  "year": 2025,
+  "genre": "action,thriller,crime,drama",
+  "poster": 1
+ },
+ {
+  "qid": "Q121547814",
+  "title": "The Watchers",
+  "year": 2024,
+  "genre": "horror",
+  "poster": 1
+ },
+ {
+  "qid": "Q141078509",
+  "title": "Niu Lai",
+  "year": 2026,
+  "genre": null,
+  "poster": 0
+ },
+ {
+  "qid": "Q135001892",
+  "title": "Gatto",
+  "year": 2027,
+  "genre": "comedy",
+  "poster": 1
+ },
+ {
+  "qid": "Q20762695",
+  "title": "Sultan",
+  "year": 2016,
+  "genre": "action,drama",
+  "poster": 1
+ },
+ {
+  "qid": "Q58814579",
+  "title": "My Spy",
+  "year": 2020,
+  "genre": "action,thriller,comedy",
+  "poster": 1
+ },
+ {
+  "qid": "Q106590131",
+  "title": "The Good Nurse",
+  "year": 2022,
+  "genre": "thriller,crime,drama,biography",
+  "poster": 1
+ },
+ {
+  "qid": "Q126453844",
+  "title": "Plankton: The Movie",
+  "year": 2025,
+  "genre": "adventure,fantasy,comedy,musical",
+  "poster": 1
+ },
+ {
+  "qid": "Q131101064",
+  "title": "Ice Age: Boiling Point",
+  "year": 2027,
+  "genre": "adventure,comedy",
+  "poster": 0
+ },
+ {
+  "qid": "Q616265",
+  "title": "Friends with Kids",
+  "year": 2011,
+  "genre": "romance,comedy,drama",
+  "poster": 1
+ },
+ {
+  "qid": "Q16253210",
+  "title": "Prem Ratan Dhan Payo",
+  "year": 2015,
+  "genre": "action,romance,drama",
+  "poster": 0
+ },
+ {
+  "qid": "Q16254978",
+  "title": "Mary Kom",
+  "year": 2014,
+  "genre": "sport,biography",
+  "poster": 1
+ },
+ {
+  "qid": "Q54958357",
+  "title": "Ip Man 4: The Finale",
+  "year": 2019,
+  "genre": "action",
+  "poster": 1
+ },
+ {
+  "qid": "Q60737911",
+  "title": "Run",
+  "year": 2020,
+  "genre": "horror,thriller,drama",
+  "poster": 0
+ },
+ {
+  "qid": "Q64390886",
+  "title": "War",
+  "year": 2019,
+  "genre": "action",
+  "poster": 1
+ },
+ {
+  "qid": "Q106363032",
+  "title": "Kimi",
+  "year": 2022,
+  "genre": "thriller",
+  "poster": 1
+ },
+ {
+  "qid": "Q111883640",
+  "title": "Harold and the Purple Crayon",
+  "year": 2024,
+  "genre": "action,fantasy,comedy,family",
+  "poster": 1
+ },
+ {
+  "qid": "Q681424",
+  "title": "Live 2003",
+  "year": 2003,
+  "genre": null,
+  "poster": 0
+ },
+ {
+  "qid": "Q48671143",
+  "title": "Gully Boy",
+  "year": 2019,
+  "genre": "musical",
+  "poster": 0
+ },
+ {
+  "qid": "Q52001021",
+  "title": "Carmen & Lola",
+  "year": 2018,
+  "genre": "romance,drama",
+  "poster": 0
+ },
+ {
+  "qid": "Q57779949",
+  "title": "Like a Boss",
+  "year": 2020,
+  "genre": "comedy",
+  "poster": 1
+ },
+ {
+  "qid": "Q60049818",
+  "title": "Lucy in the Sky",
+  "year": 2019,
+  "genre": "drama",
+  "poster": 0
+ },
+ {
+  "qid": "Q109860581",
+  "title": "Batgirl",
+  "year": 0,
+  "genre": "action,adventure,crime",
+  "poster": 0
+ },
+ {
+  "qid": "Q111594409",
+  "title": "Mr. Harrigan's Phone",
+  "year": 2022,
+  "genre": "scifi,thriller",
+  "poster": 0
+ },
+ {
+  "qid": "Q541412",
+  "title": "13 Ghosts",
+  "year": 1960,
+  "genre": "horror,mystery",
+  "poster": 1
+ },
+ {
+  "qid": "Q19320927",
+  "title": "Airlift",
+  "year": 2016,
+  "genre": "action,war",
+  "poster": 0
+ },
+ {
+  "qid": "Q19807569",
+  "title": "Tanhaji",
+  "year": 2020,
+  "genre": "history",
+  "poster": 1
+ },
+ {
+  "qid": "Q55257871",
+  "title": "What Men Want",
+  "year": 2019,
+  "genre": "fantasy,romance,comedy",
+  "poster": 1
+ },
+ {
+  "qid": "Q48671585",
+  "title": "Paul, Apostle of Christ",
+  "year": 2018,
+  "genre": "drama,biography",
+  "poster": 1
+ },
+ {
+  "qid": "Q58393757",
+  "title": "The Willoughbys",
+  "year": 2020,
+  "genre": "comedy",
+  "poster": 0
+ },
+ {
+  "qid": "Q116599963",
+  "title": "A Family Affair",
+  "year": 2024,
+  "genre": "romance,comedy",
+  "poster": 1
+ },
+ {
+  "qid": "Q130532687",
+  "title": "Song Sung Blue",
+  "year": 2025,
+  "genre": "drama,musical,biography",
+  "poster": 1
+ },
+ {
+  "qid": "Q382760",
+  "title": "Narinder Singh Kapany",
+  "year": 0,
+  "genre": null,
+  "poster": 0
+ },
+ {
+  "qid": "Q1088497",
+  "title": "The Big Four: Live from Sofia, Bulgaria",
+  "year": 2010,
+  "genre": null,
+  "poster": 0
+ },
+ {
+  "qid": "Q20649274",
+  "title": "Baaghi: A Rebel For Love",
+  "year": 2016,
+  "genre": "action,romance",
+  "poster": 0
+ },
+ {
+  "qid": "Q27957908",
+  "title": "Brahmāstra Part One: Shiva",
+  "year": 2022,
+  "genre": "fantasy",
+  "poster": 1
+ },
+ {
+  "qid": "Q38804949",
+  "title": "Baaghi 2",
+  "year": 2018,
+  "genre": "action",
+  "poster": 1
+ },
+ {
+  "qid": "Q39057768",
+  "title": "Raazi",
+  "year": 2018,
+  "genre": "action,thriller",
+  "poster": 1
+ },
+ {
+  "qid": "Q61774239",
+  "title": "Playing with Fire",
+  "year": 2019,
+  "genre": "comedy,family",
+  "poster": 1
+ },
+ {
+  "qid": "Q73543906",
+  "title": "Moxie",
+  "year": 2021,
+  "genre": "comedy,drama",
+  "poster": 1
+ },
+ {
+  "qid": "Q104902025",
+  "title": "They Cloned Tyrone",
+  "year": 2023,
+  "genre": "scifi,comedy",
+  "poster": 1
+ },
+ {
+  "qid": "Q124737605",
+  "title": "Greenland 2: Migration",
+  "year": 2026,
+  "genre": "action,adventure,scifi,thriller",
+  "poster": 1
+ },
+ {
+  "qid": "Q124547601",
+  "title": "The Last Showgirl",
+  "year": 2024,
+  "genre": "drama",
+  "poster": 1
+ },
+ {
+  "qid": "Q129759798",
+  "title": "Dreams",
+  "year": 2024,
+  "genre": "drama",
+  "poster": 1
+ },
+ {
+  "qid": "Q135825188",
+  "title": "Fatherland",
+  "year": 2026,
+  "genre": "drama,biography",
+  "poster": 1
+ },
+ {
+  "qid": "Q137946980",
+  "title": "All of a Sudden",
+  "year": 2026,
+  "genre": "drama",
+  "poster": 1
+ },
+ {
+  "qid": "Q3077445",
+  "title": "Sherlock Holmes",
+  "year": 1916,
+  "genre": "crime,mystery,drama",
+  "poster": 1
+ },
+ {
+  "qid": "Q4451599",
+  "title": "Taras Bulba",
+  "year": 1909,
+  "genre": "drama,history",
+  "poster": 0
+ },
+ {
+  "qid": "Q16251591",
+  "title": "How Brown Saw the Baseball Game",
+  "year": 1907,
+  "genre": "comedy",
+  "poster": 0
+ },
+ {
+  "qid": "Q16249345",
+  "title": "The Citizen",
+  "year": 2012,
+  "genre": null,
+  "poster": 1
+ },
+ {
+  "qid": "Q124023278",
+  "title": "The Ledge",
+  "year": 2022,
+  "genre": null,
+  "poster": 1
+ },
+ {
+  "qid": "Q39073297",
+  "title": "The Endless",
+  "year": 2017,
+  "genre": null,
+  "poster": 1
+ },
+ {
+  "qid": "Q54020736",
+  "title": "Lamborghini: The Man Behind the Legend",
+  "year": 2022,
+  "genre": null,
+  "poster": 1
+ },
+ {
+  "qid": "Q7313960",
+  "title": "Repeaters",
+  "year": 2010,
+  "genre": null,
+  "poster": 1
+ },
+ {
+  "qid": "Q65077057",
+  "title": "Mosul",
+  "year": 2019,
+  "genre": null,
+  "poster": 1
+ },
+ {
+  "qid": "Q113244839",
+  "title": "Avengers: Doomsday",
+  "year": 2026,
+  "genre": null,
+  "poster": 0
+ },
+ {
+  "qid": "Q125822675",
+  "title": "Above the Below",
+  "year": 2026,
+  "genre": null,
+  "poster": 0
+ },
+ {
+  "qid": "Q141251295",
+  "title": "Bury the Devil",
+  "year": 2026,
+  "genre": null,
+  "poster": 0
+ },
+ {
+  "qid": "Q136108814",
+  "title": "Violent Night 2",
+  "year": 2026,
+  "genre": null,
+  "poster": 0
+ }
+]

@@ -1,0 +1,2830 @@
+{
+ "at": "2026-12-18",
+ "reason": "user rule: short films are < 40 minutes (Academy standard)",
+ "threshold_min": 40,
+ "count": 188,
+ "works": [
+  {
+   "row": [
+    "Q244971",
+    "A Trip to the Moon",
+    1902,
+    "film",
+    57,
+    [
+     "Q142"
+    ],
+    1
+   ],
+   "minutes": 16.0,
+   "genre": "scifi,fantasy,comedy"
+  },
+  {
+   "row": [
+    "Q816038",
+    "Steamboat Willie",
+    1928,
+    "film",
+    54,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 8.0,
+   "genre": "comedy,musical"
+  },
+  {
+   "row": [
+    "Q190575",
+    "Un Chien Andalou",
+    1929,
+    "film",
+    51,
+    [
+     "Q142"
+    ],
+    2
+   ],
+   "minutes": 16.0,
+   "genre": "fantasy,horror"
+  },
+  {
+   "row": [
+    "Q470329",
+    "The Great Train Robbery",
+    1903,
+    "film",
+    47,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 12.0,
+   "genre": "action,crime,western"
+  },
+  {
+   "row": [
+    "Q487612",
+    "Innocence of Muslims",
+    2012,
+    "film",
+    42,
+    [
+     "Q30"
+    ],
+    2
+   ],
+   "minutes": 14.0,
+   "genre": null
+  },
+  {
+   "row": [
+    "Q260138",
+    "Hedgehog in the Fog",
+    1975,
+    "film",
+    39,
+    [
+     "Q15180"
+    ],
+    0
+   ],
+   "minutes": 11.0,
+   "genre": "fantasy"
+  },
+  {
+   "row": [
+    "Q464761",
+    "The Kiss",
+    1896,
+    "film",
+    38,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 18.0,
+   "genre": "romance"
+  },
+  {
+   "row": [
+    "Q18398561",
+    "Frozen Fever",
+    2015,
+    "film",
+    37,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 7.0,
+   "genre": "adventure,fantasy,comedy,musical"
+  },
+  {
+   "row": [
+    "Q1140317",
+    "Shoulder Arms",
+    1918,
+    "film",
+    36,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 36.0,
+   "genre": "war,comedy"
+  },
+  {
+   "row": [
+    "Q1753096",
+    "Plane Crazy",
+    1929,
+    "film",
+    36,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 6.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q1151392",
+    "Kid Auto Races at Venice",
+    1914,
+    "film",
+    35,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 6.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q1070484",
+    "A Dog's Life",
+    1918,
+    "film",
+    35,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 33.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q1135816",
+    "Frankenstein",
+    1910,
+    "film",
+    35,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 13.0,
+   "genre": "scifi,horror"
+  },
+  {
+   "row": [
+    "Q546713",
+    "Katsudō Shashin",
+    1907,
+    "film",
+    35,
+    [
+     "Q17"
+    ],
+    1
+   ],
+   "minutes": 0.1,
+   "genre": "animation"
+  },
+  {
+   "row": [
+    "Q451434",
+    "La Jetée",
+    1962,
+    "film",
+    34,
+    [
+     "Q142"
+    ],
+    1
+   ],
+   "minutes": 28.0,
+   "genre": "scifi"
+  },
+  {
+   "row": [
+    "Q1192082",
+    "The Adventurer",
+    1917,
+    "film",
+    33,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 31.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q1198333",
+    "L'Arroseur Arrosé",
+    1895,
+    "film",
+    33,
+    [
+     "Q142"
+    ],
+    1
+   ],
+   "minutes": 0.8,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q1070468",
+    "The Immigrant",
+    1917,
+    "film",
+    33,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 24.0,
+   "genre": "romance,comedy"
+  },
+  {
+   "row": [
+    "Q1141431",
+    "Making a Living",
+    1914,
+    "film",
+    33,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 13.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q1152833",
+    "One A.M.",
+    1916,
+    "film",
+    32,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 34.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q1218152",
+    "Three Little Pigs",
+    1933,
+    "film",
+    32,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 8.0,
+   "genre": "animation,fantasy,musical"
+  },
+  {
+   "row": [
+    "Q1458430",
+    "Flowers and Trees",
+    1932,
+    "film",
+    32,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 8.0,
+   "genre": "animation,musical"
+  },
+  {
+   "row": [
+    "Q1133887",
+    "Der Fuehrer's Face",
+    1943,
+    "film",
+    32,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 8.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q641474",
+    "The Tramp",
+    1915,
+    "film",
+    31,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 32.0,
+   "genre": "romance,comedy"
+  },
+  {
+   "row": [
+    "Q153603",
+    "The Haunted Castle",
+    1896,
+    "film",
+    31,
+    [
+     "Q142"
+    ],
+    1
+   ],
+   "minutes": 3.0,
+   "genre": "fantasy,horror"
+  },
+  {
+   "row": [
+    "Q1199519",
+    "The Red Balloon",
+    1956,
+    "film",
+    31,
+    [
+     "Q142"
+    ],
+    0
+   ],
+   "minutes": 34.0,
+   "genre": "fantasy,family"
+  },
+  {
+   "row": [
+    "Q282456",
+    "Big Buck Bunny",
+    2008,
+    "film",
+    31,
+    [
+     "Q55"
+    ],
+    0
+   ],
+   "minutes": 10.6,
+   "genre": "animation"
+  },
+  {
+   "row": [
+    "Q743340",
+    "The New Janitor",
+    1914,
+    "film",
+    30,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 16.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q166739",
+    "The Floorwalker",
+    1916,
+    "film",
+    30,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 24.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q1195688",
+    "The Rink",
+    1916,
+    "film",
+    30,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 24.0,
+   "genre": null
+  },
+  {
+   "row": [
+    "Q1236304",
+    "Jeanne d'Arc",
+    1900,
+    "film",
+    30,
+    [
+     "Q142"
+    ],
+    0
+   ],
+   "minutes": 11.0,
+   "genre": "drama,history"
+  },
+  {
+   "row": [
+    "Q1140172",
+    "The Pawnshop",
+    1916,
+    "film",
+    30,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 32.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q1852843",
+    "Alice in Wonderland",
+    1903,
+    "film",
+    30,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "minutes": 8.0,
+   "genre": "fantasy"
+  },
+  {
+   "row": [
+    "Q1923676",
+    "The Cure",
+    1917,
+    "film",
+    30,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 31.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q2294948",
+    "The Fireman",
+    1916,
+    "film",
+    30,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 24.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q30318729",
+    "Olaf's Frozen Adventure",
+    2017,
+    "film",
+    30,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 21.0,
+   "genre": "adventure,fantasy,comedy,musical"
+  },
+  {
+   "row": [
+    "Q749153",
+    "Geri's Game",
+    1997,
+    "film",
+    30,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 5.0,
+   "genre": "comedy,family"
+  },
+  {
+   "row": [
+    "Q2291409",
+    "The Bank",
+    1915,
+    "film",
+    29,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 33.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q759443",
+    "Sunnyside",
+    1919,
+    "film",
+    29,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 29.0,
+   "genre": "fantasy,comedy"
+  },
+  {
+   "row": [
+    "Q2345856",
+    "Behind the Screen",
+    1916,
+    "film",
+    29,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 23.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q1197772",
+    "The Vagabond",
+    1916,
+    "film",
+    29,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 24.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q825197",
+    "Elephants Dream",
+    2006,
+    "film",
+    29,
+    [
+     "Q55"
+    ],
+    0
+   ],
+   "minutes": 11.0,
+   "genre": null
+  },
+  {
+   "row": [
+    "Q925587",
+    "Sintel",
+    2010,
+    "film",
+    29,
+    [
+     "Q55"
+    ],
+    0
+   ],
+   "minutes": 14.8,
+   "genre": "fantasy"
+  },
+  {
+   "row": [
+    "Q1128535",
+    "Fred Ott's Sneeze",
+    1894,
+    "film",
+    29,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 0.1,
+   "genre": null
+  },
+  {
+   "row": [
+    "Q2345559",
+    "The Masquerader",
+    1914,
+    "film",
+    28,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 13.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q556464",
+    "Gertie the Dinosaur",
+    1914,
+    "film",
+    28,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 12.0,
+   "genre": "action,fantasy"
+  },
+  {
+   "row": [
+    "Q1551630",
+    "Laughing Gas",
+    1914,
+    "film",
+    28,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 16.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q733819",
+    "Easy Street",
+    1917,
+    "film",
+    28,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 19.0,
+   "genre": null
+  },
+  {
+   "row": [
+    "Q2346553",
+    "Mabel's Strange Predicament",
+    1914,
+    "film",
+    28,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 17.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q2294264",
+    "His New Job",
+    1915,
+    "film",
+    28,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 32.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q110519496",
+    "The Wonderful Story of Henry Sugar",
+    2023,
+    "film",
+    28,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 37.0,
+   "genre": "adventure,comedy,drama"
+  },
+  {
+   "row": [
+    "Q854938",
+    "Puss Gets the Boot",
+    1940,
+    "film",
+    28,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 9.0,
+   "genre": "comedy,family"
+  },
+  {
+   "row": [
+    "Q94748",
+    "Fantasmagorie",
+    1908,
+    "film",
+    28,
+    [
+     "Q142"
+    ],
+    0
+   ],
+   "minutes": 1.0,
+   "genre": "comedy,family"
+  },
+  {
+   "row": [
+    "Q1218820",
+    "The Wise Little Hen",
+    1934,
+    "film",
+    28,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 7.0,
+   "genre": "animation"
+  },
+  {
+   "row": [
+    "Q2117418",
+    "Cinderella",
+    1899,
+    "film",
+    28,
+    [
+     "Q142"
+    ],
+    0
+   ],
+   "minutes": 6.0,
+   "genre": "fantasy,romance,family"
+  },
+  {
+   "row": [
+    "Q939385",
+    "Vincent",
+    1982,
+    "film",
+    27,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 6.0,
+   "genre": "fantasy,horror,drama"
+  },
+  {
+   "row": [
+    "Q153591",
+    "Escamotage d'une dame au théâtre Robert Houdin",
+    1896,
+    "film",
+    27,
+    [
+     "Q142"
+    ],
+    0
+   ],
+   "minutes": 1.0,
+   "genre": "fantasy"
+  },
+  {
+   "row": [
+    "Q1148649",
+    "The Idle Class",
+    1921,
+    "film",
+    27,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 32.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q976849",
+    "A Night in the Show",
+    1915,
+    "film",
+    27,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 30.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q2367759",
+    "His New Profession",
+    1914,
+    "film",
+    27,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 16.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q2294295",
+    "A Night Out",
+    1915,
+    "film",
+    27,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 33.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q2346516",
+    "The Champion",
+    1915,
+    "film",
+    27,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 33.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q2445896",
+    "Work",
+    1915,
+    "film",
+    27,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 33.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q2446427",
+    "His Trysting Place",
+    1914,
+    "film",
+    27,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 16.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q2482645",
+    "The Count",
+    1916,
+    "film",
+    27,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 34.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q1251918",
+    "Dough and Dynamite",
+    1914,
+    "film",
+    27,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 33.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q1638927",
+    "Sherlock Holmes Baffled",
+    1900,
+    "film",
+    27,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 0.5,
+   "genre": "fantasy,thriller,crime,mystery"
+  },
+  {
+   "row": [
+    "Q15090947",
+    "Toy Story of Terror!",
+    2013,
+    "film",
+    27,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 22.0,
+   "genre": "horror,comedy"
+  },
+  {
+   "row": [
+    "Q979022",
+    "Pauvre Pierrot",
+    1892,
+    "film",
+    27,
+    [
+     "Q142"
+    ],
+    0
+   ],
+   "minutes": 4.0,
+   "genre": "romance,comedy"
+  },
+  {
+   "row": [
+    "Q1969617",
+    "The Wrong Trousers",
+    1993,
+    "film",
+    27,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "minutes": 30.0,
+   "genre": "crime,comedy"
+  },
+  {
+   "row": [
+    "Q1783701",
+    "A Grand Day Out",
+    1989,
+    "film",
+    27,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "minutes": 23.0,
+   "genre": "adventure,fantasy,comedy,family"
+  },
+  {
+   "row": [
+    "Q2446414",
+    "The Face on the Bar Room Floor",
+    1914,
+    "film",
+    26,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 14.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q519668",
+    "Getting Acquainted",
+    1914,
+    "film",
+    26,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 16.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q921678",
+    "Shanghaied",
+    1915,
+    "film",
+    26,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 30.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q973676",
+    "A Day's Pleasure",
+    1919,
+    "film",
+    26,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 18.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q658822",
+    "In the Park",
+    1915,
+    "film",
+    26,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 33.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q2174031",
+    "The Adventures of Dollie",
+    1908,
+    "film",
+    26,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 12.0,
+   "genre": "action,drama"
+  },
+  {
+   "row": [
+    "Q2345349",
+    "His Musical Career",
+    1914,
+    "film",
+    26,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 16.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q2345539",
+    "Caught in the Rain",
+    1914,
+    "film",
+    26,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 16.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q2346217",
+    "A Busy Day",
+    1914,
+    "film",
+    26,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 16.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q2446402",
+    "Between Showers",
+    1914,
+    "film",
+    26,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 15.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q2449461",
+    "A Woman",
+    1915,
+    "film",
+    26,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 20.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q1984935",
+    "A Corner in Wheat",
+    1909,
+    "film",
+    26,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 14.0,
+   "genre": "drama"
+  },
+  {
+   "row": [
+    "Q119439833",
+    "Once Upon a Studio",
+    2023,
+    "film",
+    26,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 9.0,
+   "genre": "action,fantasy"
+  },
+  {
+   "row": [
+    "Q44408",
+    "Captain EO",
+    1986,
+    "film",
+    26,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 17.0,
+   "genre": "scifi,musical"
+  },
+  {
+   "row": [
+    "Q44477",
+    "Michael Jackson's Ghosts",
+    1996,
+    "film",
+    26,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 38.0,
+   "genre": "horror,musical"
+  },
+  {
+   "row": [
+    "Q887569",
+    "The Cat Concerto",
+    1947,
+    "film",
+    26,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 8.0,
+   "genre": "musical"
+  },
+  {
+   "row": [
+    "Q914155",
+    "Luxo Jr.",
+    1986,
+    "film",
+    26,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 2.0,
+   "genre": "comedy,family"
+  },
+  {
+   "row": [
+    "Q388517",
+    "Shrek the Halls",
+    2007,
+    "film",
+    26,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 27.0,
+   "genre": "fantasy,comedy,family"
+  },
+  {
+   "row": [
+    "Q400097",
+    "A Close Shave",
+    1995,
+    "film",
+    26,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "minutes": 31.0,
+   "genre": "fantasy,comedy,family"
+  },
+  {
+   "row": [
+    "Q24495873",
+    "Piper",
+    2016,
+    "film",
+    26,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 6.0,
+   "genre": "family"
+  },
+  {
+   "row": [
+    "Q2252695",
+    "Paperman",
+    2012,
+    "film",
+    25,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 6.0,
+   "genre": "romance,comedy"
+  },
+  {
+   "row": [
+    "Q152865",
+    "Robbing Cleopatra's Tomb",
+    1899,
+    "film",
+    25,
+    [
+     "Q142"
+    ],
+    0
+   ],
+   "minutes": 2.0,
+   "genre": "fantasy,horror"
+  },
+  {
+   "row": [
+    "Q203383",
+    "1984",
+    1984,
+    "film",
+    25,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 1.0,
+   "genre": null
+  },
+  {
+   "row": [
+    "Q930154",
+    "Police",
+    1916,
+    "film",
+    25,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 34.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q947297",
+    "By the Sea",
+    1915,
+    "film",
+    25,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 14.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q687780",
+    "The Rounders",
+    1914,
+    "film",
+    25,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 16.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q762380",
+    "Cruel, Cruel Love",
+    1914,
+    "film",
+    25,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 16.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q2590524",
+    "Mabel's Busy Day",
+    1914,
+    "film",
+    25,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 16.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q2445490",
+    "Tango Tangles",
+    1914,
+    "film",
+    25,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 12.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q2446193",
+    "Those Love Pangs",
+    1914,
+    "film",
+    25,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 16.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q2447133",
+    "Mabel's Married Life",
+    1914,
+    "film",
+    25,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 17.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q2563734",
+    "The Impossible Voyage",
+    1904,
+    "film",
+    25,
+    [
+     "Q142"
+    ],
+    0
+   ],
+   "minutes": 24.0,
+   "genre": "adventure,scifi,fantasy"
+  },
+  {
+   "row": [
+    "Q1191049",
+    "A Jitney Elopement",
+    1915,
+    "film",
+    25,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 33.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q1211063",
+    "The Bond",
+    1918,
+    "film",
+    25,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 11.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q1824475",
+    "Life of an American Fireman",
+    1903,
+    "film",
+    25,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 6.0,
+   "genre": "action,drama"
+  },
+  {
+   "row": [
+    "Q1077221",
+    "Ice Age: A Mammoth Christmas",
+    2011,
+    "film",
+    25,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 25.0,
+   "genre": "adventure,comedy,family"
+  },
+  {
+   "row": [
+    "Q936260",
+    "For the Birds",
+    2000,
+    "film",
+    25,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 3.0,
+   "genre": "comedy,family"
+  },
+  {
+   "row": [
+    "Q2531855",
+    "The Skeleton Dance",
+    1929,
+    "film",
+    25,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 6.0,
+   "genre": "animation,horror"
+  },
+  {
+   "row": [
+    "Q1215996",
+    "The Tortoise and the Hare",
+    1935,
+    "film",
+    25,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 9.0,
+   "genre": "animation"
+  },
+  {
+   "row": [
+    "Q1539739",
+    "Mickey's Christmas Carol",
+    1983,
+    "film",
+    25,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 25.0,
+   "genre": "comedy,family"
+  },
+  {
+   "row": [
+    "Q47486990",
+    "Dear Basketball",
+    2017,
+    "film",
+    25,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 5.0,
+   "genre": "drama,sport"
+  },
+  {
+   "row": [
+    "Q966597",
+    "One Week",
+    1920,
+    "film",
+    24,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 22.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q268879",
+    "Burlesque on Carmen",
+    1915,
+    "film",
+    24,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 37.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q302537",
+    "A Film Johnnie",
+    1914,
+    "film",
+    24,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 15.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q971940",
+    "Triple Trouble",
+    1918,
+    "film",
+    24,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 23.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q2299920",
+    "Caught in a Cabaret",
+    1914,
+    "film",
+    24,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 16.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q2445751",
+    "Recreation",
+    1914,
+    "film",
+    24,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 7.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q2446049",
+    "Gentlemen of Nerve",
+    1914,
+    "film",
+    24,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 16.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q2446950",
+    "The Property Man",
+    1914,
+    "film",
+    24,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 31.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q2457915",
+    "His Prehistoric Past",
+    1914,
+    "film",
+    24,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 33.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q1319849",
+    "The Infernal Cauldron",
+    1903,
+    "film",
+    24,
+    [
+     "Q142"
+    ],
+    0
+   ],
+   "minutes": 1.0,
+   "genre": "fantasy,comedy"
+  },
+  {
+   "row": [
+    "Q1920204",
+    "Men Boxing",
+    1891,
+    "film",
+    24,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 0.1,
+   "genre": "sport"
+  },
+  {
+   "row": [
+    "Q404535",
+    "Winnie-the-Pooh",
+    1969,
+    "film",
+    24,
+    [
+     "Q15180"
+    ],
+    0
+   ],
+   "minutes": 10.0,
+   "genre": "adventure,musical,family"
+  },
+  {
+   "row": [
+    "Q1217867",
+    "The Old Mill",
+    1937,
+    "film",
+    24,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 9.0,
+   "genre": "animation"
+  },
+  {
+   "row": [
+    "Q264812",
+    "Voices of a Distant Star",
+    2002,
+    "film",
+    23,
+    [
+     "Q17"
+    ],
+    0
+   ],
+   "minutes": 25.0,
+   "genre": "animation,scifi"
+  },
+  {
+   "row": [
+    "Q199039",
+    "Pay Day",
+    1922,
+    "film",
+    23,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 26.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q474531",
+    "Hotel Chevalier",
+    2007,
+    "film",
+    23,
+    [
+     "Q30",
+     "Q142"
+    ],
+    0
+   ],
+   "minutes": 13.0,
+   "genre": "romance,drama"
+  },
+  {
+   "row": [
+    "Q590908",
+    "Chess Fever",
+    1925,
+    "film",
+    23,
+    [
+     "Q15180"
+    ],
+    0
+   ],
+   "minutes": 28.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q1055962",
+    "Frankenweenie",
+    1984,
+    "film",
+    23,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 29.0,
+   "genre": "scifi,fantasy"
+  },
+  {
+   "row": [
+    "Q966923",
+    "The Lonely Villa",
+    1909,
+    "film",
+    23,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 8.0,
+   "genre": "crime,drama"
+  },
+  {
+   "row": [
+    "Q1576292",
+    "Her Friend the Bandit",
+    1914,
+    "film",
+    23,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 16.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q627924",
+    "The Dickson Experimental Sound Film",
+    1895,
+    "film",
+    23,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 0.3,
+   "genre": "musical"
+  },
+  {
+   "row": [
+    "Q2599933",
+    "Bezhin Meadow",
+    1937,
+    "film",
+    23,
+    [
+     "Q15180"
+    ],
+    0
+   ],
+   "minutes": 30.0,
+   "genre": "drama"
+  },
+  {
+   "row": [
+    "Q2446360",
+    "The Star Boarder",
+    1914,
+    "film",
+    23,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 16.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q2446960",
+    "His Favorite Pastime",
+    1914,
+    "film",
+    23,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 16.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q2576383",
+    "Mabel at the Wheel",
+    1914,
+    "film",
+    23,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 18.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q28528118",
+    "Sing",
+    2016,
+    "film",
+    23,
+    [
+     "Q28"
+    ],
+    0
+   ],
+   "minutes": 25.0,
+   "genre": "drama"
+  },
+  {
+   "row": [
+    "Q615812",
+    "The Gallopin' Gaucho",
+    1928,
+    "film",
+    23,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 6.0,
+   "genre": "western,comedy"
+  },
+  {
+   "row": [
+    "Q4096274",
+    "The Bremen Town Musicians",
+    1969,
+    "film",
+    23,
+    [
+     "Q15180"
+    ],
+    0
+   ],
+   "minutes": 21.0,
+   "genre": "animation,fantasy,comedy,musical"
+  },
+  {
+   "row": [
+    "Q166385",
+    "A Terrible Night",
+    1896,
+    "film",
+    23,
+    [
+     "Q142"
+    ],
+    0
+   ],
+   "minutes": 1.0,
+   "genre": "horror,comedy"
+  },
+  {
+   "row": [
+    "Q959124",
+    "The Conquest of the Pole",
+    1912,
+    "film",
+    22,
+    [
+     "Q142"
+    ],
+    1
+   ],
+   "minutes": 33.0,
+   "genre": "adventure,scifi,fantasy"
+  },
+  {
+   "row": [
+    "Q2518742",
+    "His Regeneration",
+    1915,
+    "film",
+    22,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 15.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q1812066",
+    "The Knockout",
+    1914,
+    "film",
+    22,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 27.0,
+   "genre": "comedy,sport"
+  },
+  {
+   "row": [
+    "Q1922418",
+    "Meshes of the Afternoon",
+    1943,
+    "film",
+    22,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 14.0,
+   "genre": null
+  },
+  {
+   "row": [
+    "Q501348",
+    "A Matter of Loaf and Death",
+    2008,
+    "film",
+    22,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "minutes": 30.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q2614318",
+    "Kung Fu Panda Holiday",
+    2010,
+    "film",
+    22,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 25.0,
+   "genre": "comedy,drama,family"
+  },
+  {
+   "row": [
+    "Q18049213",
+    "Toy Story That Time Forgot",
+    2014,
+    "film",
+    22,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 21.0,
+   "genre": "family"
+  },
+  {
+   "row": [
+    "Q549465",
+    "Tin Toy",
+    1988,
+    "film",
+    22,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 5.0,
+   "genre": "animation,fantasy,family"
+  },
+  {
+   "row": [
+    "Q2496167",
+    "Humorous Phases of Funny Faces",
+    1906,
+    "film",
+    22,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 3.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q1136736",
+    "Those Awful Hats",
+    1909,
+    "film",
+    21,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 3.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q635167",
+    "The Music Box",
+    1932,
+    "film",
+    21,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 28.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q652102",
+    "The Queen of Spades",
+    1910,
+    "film",
+    21,
+    [
+     "Q34266"
+    ],
+    0
+   ],
+   "minutes": 15.0,
+   "genre": "fantasy,horror,drama"
+  },
+  {
+   "row": [
+    "Q653917",
+    "Cops",
+    1922,
+    "film",
+    21,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 18.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q679179",
+    "Under the Seas",
+    1907,
+    "film",
+    21,
+    [
+     "Q142"
+    ],
+    0
+   ],
+   "minutes": 18.0,
+   "genre": "scifi,fantasy"
+  },
+  {
+   "row": [
+    "Q763858",
+    "The Fatal Mallet",
+    1914,
+    "film",
+    21,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 18.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q2624114",
+    "A Thief Catcher",
+    1914,
+    "film",
+    21,
+    [
+     "Q30"
+    ],
+    1
+   ],
+   "minutes": 8.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q2718259",
+    "The Professor",
+    1919,
+    "film",
+    21,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 6.4,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q1950773",
+    "Assassin's Creed: Lineage",
+    2009,
+    "film",
+    21,
+    [
+     "Q16",
+     "Q142"
+    ],
+    1
+   ],
+   "minutes": 36.0,
+   "genre": "action,adventure"
+  },
+  {
+   "row": [
+    "Q2000314",
+    "Un bon bock",
+    1892,
+    "film",
+    21,
+    [
+     "Q142"
+    ],
+    0
+   ],
+   "minutes": 15.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q16159056",
+    "Kung Fury",
+    2015,
+    "film",
+    21,
+    [
+     "Q34"
+    ],
+    1
+   ],
+   "minutes": 31.0,
+   "genre": "action,scifi,comedy"
+  },
+  {
+   "row": [
+    "Q1179049",
+    "Day & Night",
+    2010,
+    "film",
+    21,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 6.0,
+   "genre": "animation,fantasy,comedy,family"
+  },
+  {
+   "row": [
+    "Q2457085",
+    "Hawaiian Vacation",
+    2011,
+    "film",
+    21,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 5.0,
+   "genre": "fantasy,comedy,family"
+  },
+  {
+   "row": [
+    "Q18002980",
+    "Lava",
+    2014,
+    "film",
+    20,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 7.0,
+   "genre": "romance,musical"
+  },
+  {
+   "row": [
+    "Q591676",
+    "Last Order: Final Fantasy VII",
+    2005,
+    "film",
+    20,
+    [
+     "Q17"
+    ],
+    0
+   ],
+   "minutes": 25.0,
+   "genre": "action,scifi,fantasy"
+  },
+  {
+   "row": [
+    "Q181221",
+    "A Christmas Carol",
+    1910,
+    "film",
+    20,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 10.0,
+   "genre": "fantasy,horror,drama,family"
+  },
+  {
+   "row": [
+    "Q400764",
+    "In Old California",
+    1910,
+    "film",
+    20,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 17.0,
+   "genre": "western,drama"
+  },
+  {
+   "row": [
+    "Q2186470",
+    "The Clown and His Dogs",
+    1892,
+    "film",
+    20,
+    [
+     "Q142"
+    ],
+    0
+   ],
+   "minutes": 5.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q3223723",
+    "Glumov's Diary",
+    1923,
+    "film",
+    20,
+    [
+     "Q15180"
+    ],
+    1
+   ],
+   "minutes": 5.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q3220881",
+    "Le cauchemar",
+    1896,
+    "film",
+    20,
+    [
+     "Q142"
+    ],
+    0
+   ],
+   "minutes": 1.0,
+   "genre": "fantasy"
+  },
+  {
+   "row": [
+    "Q1755044",
+    "The Kiss in the Tunnel",
+    1899,
+    "film",
+    20,
+    [
+     "Q145"
+    ],
+    0
+   ],
+   "minutes": 1.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q1756576",
+    "Submission",
+    2004,
+    "film",
+    20,
+    [
+     "Q55"
+    ],
+    0
+   ],
+   "minutes": 12.0,
+   "genre": "drama"
+  },
+  {
+   "row": [
+    "Q4095474",
+    "Boyarin Orsha",
+    1909,
+    "film",
+    20,
+    [
+     "Q34266"
+    ],
+    0
+   ],
+   "minutes": 9.0,
+   "genre": "drama"
+  },
+  {
+   "row": [
+    "Q55070849",
+    "Bao",
+    2018,
+    "film",
+    20,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 8.0,
+   "genre": null
+  },
+  {
+   "row": [
+    "Q247197",
+    "Merry Madagascar",
+    2009,
+    "film",
+    20,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 22.0,
+   "genre": "family"
+  },
+  {
+   "row": [
+    "Q1139947",
+    "Shrek 4-D",
+    2003,
+    "film",
+    20,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 12.0,
+   "genre": "fantasy,comedy,family"
+  },
+  {
+   "row": [
+    "Q584023",
+    "Secrets of the Furious Five",
+    2009,
+    "film",
+    20,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 24.0,
+   "genre": "action,comedy"
+  },
+  {
+   "row": [
+    "Q615466",
+    "Boundin'",
+    2003,
+    "film",
+    20,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 5.0,
+   "genre": "animation,comedy,musical,family"
+  },
+  {
+   "row": [
+    "Q785706",
+    "One Man Band",
+    2005,
+    "film",
+    20,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 7.1,
+   "genre": "comedy,musical,family"
+  },
+  {
+   "row": [
+    "Q2054133",
+    "The Dull Sword",
+    1917,
+    "film",
+    20,
+    [
+     "Q17"
+    ],
+    0
+   ],
+   "minutes": 2.0,
+   "genre": "animation"
+  },
+  {
+   "row": [
+    "Q2219678",
+    "Mater and the Ghostlight",
+    2006,
+    "film",
+    20,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 7.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q2421307",
+    "The Band Concert",
+    1935,
+    "film",
+    20,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 9.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q2535572",
+    "Autour d'une cabine",
+    1894,
+    "film",
+    20,
+    [
+     "Q142"
+    ],
+    0
+   ],
+   "minutes": 2.0,
+   "genre": "comedy"
+  },
+  {
+   "row": [
+    "Q1297233",
+    "Ferdinand the Bull",
+    1938,
+    "film",
+    20,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 8.0,
+   "genre": null
+  },
+  {
+   "row": [
+    "Q1357642",
+    "The Yankee Doodle Mouse",
+    1943,
+    "film",
+    20,
+    [
+     "Q30"
+    ],
+    0
+   ],
+   "minutes": 8.0,
+   "genre": null
+  },
+  {
+   "row": [
+    "Q1141772",
+    "Le Coucher de la Mariée",
+    1896,
+    "film",
+    20,
+    [
+     "Q142"
+    ],
+    0
+   ],
+   "minutes": 3.0,
+   "genre": "drama"
+  },
+  {
+   "row": [
+    "Q1571076",
+    "Après le bal",
+    1897,
+    "film",
+    20,
+    [
+     "Q142"
+    ],
+    0
+   ],
+   "minutes": 1.0,
+   "genre": null
+  },
+  {
+   "row": [
+    "Q2071862",
+    "Barbe-bleue",
+    1901,
+    "film",
+    20,
+    [
+     "Q142"
+    ],
+    0
+   ],
+   "minutes": 9.0,
+   "genre": "fantasy,horror"
+  }
+ ]
+}
