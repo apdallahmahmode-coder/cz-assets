@@ -1,7 +1,7 @@
 {
  "at": "2026-12-18",
  "reason": "user rule: no documentaries and no short films in the app",
- "count": 293,
+ "count": 294,
  "works": [
   {
    "row": [
@@ -4498,6 +4498,22 @@
    ],
    "genre": "documentary",
    "why": "documentary"
+  },
+  {
+   "row": [
+    "Q98078635",
+    "Sportin' Life",
+    2020,
+    "film",
+    0,
+    [
+     "Q38"
+    ],
+    0
+   ],
+   "genre": null,
+   "why": "documentary (Venice 2020 out of competition; YSL Productions) - added 2026-12-21 at user request"
   }
- ]
+ ],
+ "at2": "2026-12-21"
 }
