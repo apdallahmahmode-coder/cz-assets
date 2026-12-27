@@ -1,0 +1,41 @@
+name: add-cards
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: add-cards
+
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: decode cards
+        run: |
+          cat > /tmp/add.py <<'PY'
+          import json, base64, os
+
+          p = json.load(open('cards_payload.json', encoding='utf-8'))
+          os.makedirs('p', exist_ok=True)
+          n = 0
+          for i, b in p.items():
+              open('p/%s.webp' % i, 'wb').write(base64.b64decode(b))
+              n += 1
+          print('wrote', n, 'cards')
+          PY
+          python3 /tmp/add.py
+
+      - name: commit
+        run: |
+          rm -f cards_payload.json
+          git config user.name "cinemazika-bot"
+          git config user.email "cinemazika-bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "posters: 60 generated cards for egyptian works with no poster"
+          git push
